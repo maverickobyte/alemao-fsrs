@@ -491,22 +491,27 @@ function editor(c) {
 const lastDeck = () => localStorage.getItem('lastDeck') || 'Geral';
 function bulkSheet() {
   const m = sheet(`<h1>Adicionar em massa</h1>
-    <p class="muted small">Uma carta por linha. Formatos:<br>• <b>der Zug ; trem · train</b> (substantivo)<br>• <b>Ich {{bin}} müde ; Eu estou cansado</b> (lacuna)<br>• <b>frente ; verso</b> (comum)</p>
+    <p class="muted small">Uma carta por linha. Formatos:<br>• <b>der Zug ; trem ; Plural: die Züge</b> (substantivo; o 3º campo aparece só na resposta)<br>• <b>Ich {{bin}} müde ; Eu estou cansado</b> (lacuna)<br>• <b>frente ; verso</b> (comum)</p>
     <textarea id="bt" style="min-height:180px" placeholder="der Bahnhof ; estação&#10;die Reise ; viagem"></textarea>
     <label>Baralho</label><input id="bd" value="${esc(lastDeck())}">
     <div class="row" style="margin-top:14px"><button class="btn primary" id="ok">Adicionar</button><button class="btn" id="cancel">Cancelar</button></div>`);
   $('#cancel', m).onclick = () => { m.remove(); render(); };
   $('#ok', m).onclick = () => {
-    const deck = $('#bd', m).value.trim() || 'Geral'; let n = 0;
+    const deck = $('#bd', m).value.trim() || 'Geral'; let n = 0, skipped = 0;
+    const haveNoun = new Set(db.cards.filter(c => c.type === 'noun').map(c => (c.article + ' ' + c.word).toLowerCase()));
+    const haveCloze = new Set(db.cards.filter(c => c.type === 'cloze').map(c => c.text.toLowerCase()));
     for (const line of $('#bt', m).value.split('\n')) {
       const [a, ...rest] = line.split(/\s*;\s*|\t/); const b = rest.join(' ; '); if (!a.trim()) continue;
       const nm = a.trim().match(/^(der|die|das)\s+(\S.*)$/i);
-      if (a.includes('{{')) db.cards.push(newCard({ type: 'cloze', text: a.trim(), extra: b, deck }));
-      else if (nm && b) db.cards.push(newCard({ type: 'noun', article: nm[1].toLowerCase(), word: nm[2], tr: b, ex: '', deck }));
+      if (a.includes('{{')) { if (haveCloze.has(a.trim().toLowerCase())) { skipped++; continue; } haveCloze.add(a.trim().toLowerCase()); db.cards.push(newCard({ type: 'cloze', text: a.trim(), extra: b, deck })); }
+      else if (nm && b) {
+        const k = (nm[1] + ' ' + nm[2]).toLowerCase(); if (haveNoun.has(k)) { skipped++; continue; } haveNoun.add(k);
+        db.cards.push(newCard({ type: 'noun', article: nm[1].toLowerCase(), word: nm[2], tr: rest[0], ex: rest.slice(1).join(' ; '), deck }));
+      }
       else if (b) db.cards.push(newCard({ type: 'basic', front: a.trim(), back: b, deck }));
       else continue; n++;
     }
-    save(); m.remove(); toast(n + ' cartas adicionadas'); localStorage.setItem('lastDeck', deck); render();
+    save(); m.remove(); toast(n + ' cartas adicionadas' + (skipped ? ' · ' + skipped + ' repetidas ignoradas' : '')); localStorage.setItem('lastDeck', deck); render();
   };
 }
 

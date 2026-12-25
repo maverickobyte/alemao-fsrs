@@ -1,5 +1,5 @@
 // Service worker: deixa o app funcionar offline. Aumente VERSION quando mudar arquivos do app.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE = 'alemao-fsrs-' + VERSION;
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'seed.js', 'manifest.webmanifest',
   'vendor/ts-fsrs.umd.js', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];

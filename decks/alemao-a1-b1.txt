@@ -1,0 +1,1049 @@
+Wir haben das Auto {{repariert}} ; Nós consertamos o carro (Perfekt de reparieren)
+das Wohnzimmer ; sala de estar ; Plural: die Wohnzimmer
+Er {{gibt}} mir das Buch ; Ele me dá o livro (geben)
+Er {{sieht}} jeden Abend fern ; Ele assiste TV toda noite (sehen)
+Das ist {{möglich}} ; Isso é possível (möglich)
+der Zwischenstopp ; escala ; Plural: die Zwischenstopps
+Sie {{wollen}} nach Berlin fahren ; Eles querem ir para Berlim (wollen)
+der Sommer ; verão ; Plural: die Sommer
+der Fallschirm ; paraquedas ; Plural: die Fallschirme
+der Anflug ; aproximação ; Plural: -flüge
+die Frau ; mulher, esposa ; Plural: die Frauen
+der Elefant ; elefante ; Plural: die Elefanten
+Das Auto steht {{zwischen}} zwei Bäumen ; O carro está entre duas árvores (zwischen + Dativ)
+die Dampflok ; locomotiva a vapor ; Plural: die Dampfloks
+Das Buch {{liegt}} auf dem Tisch ; O livro está deitado na mesa (liegen)
+das Ereignis ; acontecimento ; Plural: die Ereignisse
+Ich fahre {{am}} liebsten mit dem Zug ; Eu prefiro mais que tudo ir de trem (am liebsten)
+der Entwurf ; esboço, projeto ; Plural: die Entwürfe
+der Urlaub ; férias ; Plural: die Urlaube
+Er {{sagt}}, dass er müde ist ; Ele diz que está cansado (sagen)
+Wir treffen {{uns}} um acht ; Nós nos encontramos às oito (uns, reflexivo)
+das Rohr ; tubo ; Plural: die Rohre
+Bitte {{anschnallen}} ; Por favor, apertem os cintos (anschnallen)
+Es {{lohnt}} sich ; Vale a pena (sich lohnen)
+Ich weiß, {{dass}} er heute kommt ; Eu sei que ele vem hoje (dass: verbo no fim)
+der Vorteil ; vantagem ; Plural: die Vorteile
+Ich gebe {{dem}} Kind ein Buch ; Eu dou um livro à criança (Dativ neutro)
+das Wasser ; água ; Sem plural
+die Reservierung ; reserva ; Plural: die Reservierungen
+der Berg ; montanha ; Plural: die Berge
+der Fehler ; erro ; Plural: die Fehler
+die Autobahn ; rodovia, autoestrada ; Plural: die Autobahnen
+der Saft ; suco ; Plural: die Säfte
+die Schaltung ; troca de marchas ; Plural: die Schaltungen
+die Kabine ; cabine ; Plural: die Kabinen
+Ich muss mich {{beeilen}} ; Eu preciso me apressar (reflexivo com modal)
+der Aufzug ; elevador ; Plural: die Aufzüge
+Es ist Viertel {{nach}} zehn ; São dez e quinze (Viertel nach)
+der Steigflug ; subida ; Plural: -flüge
+der Ölwechsel ; troca de óleo ; Plural: die Ölwechsel
+der Kleinwagen ; carro compacto ; Plural: die Kleinwagen
+Er gibt {{mir}} den Schlüssel ; Ele me dá a chave (mir = Dativ)
+Ich habe einen {{Fensterplatz}} gebucht ; Eu reservei um assento na janela (der Fensterplatz)
+der Damm ; barragem ; Plural: die Dämme
+der Beton ; concreto ; Sem plural
+die Straßenbahn ; bonde, VLT ; Plural: die Straßenbahnen
+die Buchung ; reserva ; Plural: die Buchungen
+Sie {{lädt}} uns zum Essen ein ; Ela nos convida para comer (einladen)
+die Mutter ; mãe ; Plural: die Mütter
+Der Zug fällt {{aus}} ; O trem foi cancelado (ausfallen separável)
+die Ursache ; causa ; Plural: die Ursachen
+die Landwirtschaft ; agricultura ; Sem plural
+Das Flugzeug {{muss}} gewartet werden ; O avião precisa ser mantido (Passiv com modal)
+der Streit ; briga ; Plural: die Streite
+das Blut ; sangue ; Sem plural
+die Katze ; gato ; Plural: die Katzen
+die Zange ; alicate ; Plural: die Zangen
+die Prüfung ; prova, exame ; Plural: die Prüfungen
+die Demokratie ; democracia ; Plural: die Demokratien
+die Feder ; mola, pena ; Plural: die Federn
+der Rock ; saia ; Plural: die Röcke
+der Flügel ; asa ; Plural: die Flügel
+die Post ; correio ; Sem plural
+der Geländewagen ; utilitário off-road ; Plural: die Geländewagen
+der Ausfall ; cancelamento, falha ; Plural: die Ausfälle
+die Nummer ; número ; Plural: die Nummern
+die Wand ; parede ; Plural: die Wände
+der Regionalzug ; trem regional ; Plural: -züge
+der Elektromotor ; motor elétrico ; Plural: die Elektromotoren
+die Gegenwart ; presente ; Sem plural
+der Wert ; valor ; Plural: die Werte
+die Tiefe ; profundidade ; Plural: die Tiefen
+Ich {{stehe}} um sechs Uhr auf ; Eu acordo às seis (aufstehen)
+der Kühler ; radiador ; Plural: die Kühler
+der Vogel ; pássaro ; Plural: die Vögel
+die Turbulenz ; turbulência ; Plural: die Turbulenzen
+die Geschichte ; história, estória ; Plural: die Geschichten
+die Besprechung ; reunião ; Plural: die Besprechungen
+Ich rufe dich morgen {{an}} ; Eu te ligo amanhã (anrufen separável)
+die Nachricht ; mensagem, notícia ; Plural: die Nachrichten
+das Spielzeug ; brinquedo ; Plural: die Spielzeuge
+der Rucksack ; mochila ; Plural: -säcke
+der Brief ; carta ; Plural: die Briefe
+der Akku ; bateria recarregável ; Plural: die Akkus
+Er {{hilft}} seinem Vater ; Ele ajuda o pai dele (helfen)
+der Zylinder ; cilindro ; Plural: die Zylinder
+die Schokolade ; chocolate ; Plural: die Schokoladen
+der Passagier ; passageiro ; Plural: die Passagiere
+der Boden ; chão ; Plural: die Böden
+Der Zug {{kommt}} um zehn Uhr an ; O trem chega às dez (ankommen)
+Ich habe dir eine Nachricht {{geschrieben}} ; Eu te escrevi uma mensagem (Perfekt de schreiben)
+das Pulver ; pó ; Plural: die Pulver
+Entschuldigen Sie, {{können}} Sie mir helfen ; Com licença, pode me ajudar (Höflichkeit)
+das Dorf ; vilarejo ; Plural: die Dörfer
+Die Frau, {{die}} hier arbeitet, ist nett ; A mulher que trabalha aqui é simpática (Relativpronomen fem.)
+Es {{wird}} kalt ; Está ficando frio (werden)
+die Kirche ; igreja ; Plural: die Kirchen
+das Geheimnis ; segredo, mistério ; Plural: die Geheimnisse
+der Mensch ; ser humano, pessoa ; Plural: die Menschen
+das Ohr ; orelha ; Plural: die Ohren
+das Café ; café, cafeteria ; Plural: die Cafés
+Ich möchte ein {{Ticket}} nach Hamburg ; Eu gostaria de um bilhete para Hamburgo (das Ticket)
+das Kind ; criança, filho ; Plural: die Kinder
+der Wind ; vento ; Plural: die Winde
+Ich {{suche}} meinen Schlüssel ; Eu procuro minha chave (suchen)
+Er interessiert sich {{für}} Flugzeuge ; Ele se interessa por aviões (sich interessieren für)
+die Software ; software ; Sem plural
+Ich habe einen Termin, {{damit}} ich nicht warten muss ; Eu marquei hora para não precisar esperar (damit = para que)
+der Beitrag ; contribuição, artigo ; Plural: die Beiträge
+die Panne ; pane ; Plural: die Pannen
+das Zahnrad ; engrenagem ; Plural: -räder
+der Schrank ; armário ; Plural: die Schränke
+Wir {{besuchen}} meine Oma ; Nós visitamos minha avó (besuchen)
+Ich sehe einen {{großen}} Hund ; Eu vejo um cachorro grande (ein-Wort, Akkusativ masc.)
+die Mehrheit ; maioria ; Plural: die Mehrheiten
+die Energie ; energia ; Plural: die Energien
+das Gas ; gás ; Plural: die Gase
+die Vorfahrt ; preferência ; Sem plural
+die Ankunft ; chegada ; Plural: die Ankünfte
+der Kuchen ; bolo ; Plural: die Kuchen
+Sie hat ein Buch {{gelesen}} ; Ela leu um livro (Perfekt de lesen)
+der Sinkflug ; descida ; Plural: -flüge
+der Regenschirm ; guarda-chuva ; Plural: die Regenschirme
+das Fahrzeug ; veículo ; Plural: die Fahrzeuge
+der Reis ; arroz ; Sem plural
+der Satz ; frase ; Plural: die Sätze
+Du {{sollst}} mehr schlafen ; Você deveria dormir mais (sollen)
+das Wort ; palavra ; Plural: die Wörter
+der Fahrer ; condutor, motorista ; Plural: die Fahrer
+die Reichweite ; autonomia ; Plural: die Reichweiten
+die Leitung ; linha, cabo, tubulação ; Plural: die Leitungen
+Die Katze sitzt {{unter}} dem Tisch ; O gato está sentado debaixo da mesa (Wo? + Dativ)
+das Handgepäck ; bagagem de mão ; Sem plural
+das Papier ; papel ; Plural: die Papiere
+der Apfel ; maçã ; Plural: die Äpfel
+die Hoffnung ; esperança ; Plural: die Hoffnungen
+der Speisewagen ; vagão-restaurante ; Plural: die Speisewagen
+die Minute ; minuto ; Plural: die Minuten
+die Hardware ; hardware ; Sem plural
+das Verfahren ; processo, procedimento ; Plural: die Verfahren
+die Hochgeschwindigkeitsstrecke ; linha de alta velocidade ; Plural: die Hochgeschwindigkeitsstrecken
+die Absicht ; intenção ; Plural: die Absichten
+das Kennzeichen ; placa do carro ; Plural: die Kennzeichen
+das Buch ; livro ; Plural: die Bücher
+der Freund ; amigo, namorado ; Plural: die Freunde
+der Reichtum ; riqueza ; Plural: -tümer
+der Roboter ; robô ; Plural: die Roboter
+die Suppe ; sopa ; Plural: die Suppen
+Ich nehme dich {{mit}} ; Eu levo você junto (mitnehmen separável)
+die Umwelt ; meio ambiente ; Sem plural
+die Lampe ; lâmpada, luminária ; Plural: die Lampen
+Ich bin um sieben Uhr {{aufgestanden}} ; Eu acordei às sete (Perfekt de aufstehen, com sein)
+Der Film {{fängt}} um acht an ; O filme começa às oito (anfangen)
+Der Reifen hat {{keine}} Luft mehr ; O pneu não tem mais ar (keine Luft)
+die Spannung ; tensão elétrica ; Plural: die Spannungen
+der Beweis ; prova, evidência ; Plural: die Beweise
+die Anlage ; instalação ; Plural: die Anlagen
+die Bank ; banco ; Plural: die Banken
+der Opa ; vovô ; Plural: die Opas
+die Frage ; pergunta ; Plural: die Fragen
+Sie {{arbeitet}} bei einer großen Firma ; Ela trabalha numa empresa grande (arbeiten)
+Sie macht die Tür {{auf}} ; Ela abre a porta (aufmachen separável)
+die Pumpe ; bomba ; Plural: die Pumpen
+das Rad ; roda, bicicleta ; Plural: die Räder
+die Maus ; rato, mouse ; Plural: die Mäuse
+Der Tank ist {{leer}} ; O tanque está vazio (leer)
+die Ladestation ; estação de recarga ; Plural: die Ladestationen
+der Stoßdämpfer ; amortecedor ; Plural: die Stoßdämpfer
+Das ist ganz {{einfach}} ; Isso é bem simples (einfach)
+der Durchmesser ; diâmetro ; Plural: die Durchmesser
+Ich freue mich {{auf}} das Wochenende ; Eu estou ansioso pelo fim de semana (sich freuen auf)
+der Abschleppwagen ; guincho ; Plural: die Abschleppwagen
+die Entwicklung ; desenvolvimento ; Plural: die Entwicklungen
+der Waggon ; vagão ; Plural: die Waggons
+das Programm ; programa ; Plural: die Programme
+die Schiene ; trilho ; Plural: die Schienen
+Ihr {{habt}} Glück ; Vocês têm sorte (haben)
+der Nachbar ; vizinho ; Plural: die Nachbarn
+das Parkhaus ; garagem de estacionamento ; Plural: -häuser
+das Haus ; casa ; Plural: die Häuser
+Woher {{kommst}} du ; De onde você vem (kommen)
+die Reibung ; atrito ; Plural: die Reibungen
+der Winter ; inverno ; Plural: die Winter
+der Propeller ; hélice ; Plural: die Propeller
+das Beispiel ; exemplo ; Plural: die Beispiele
+der Dampf ; vapor ; Plural: die Dämpfe
+Wir haben Pizza {{gegessen}} ; Nós comemos pizza (Perfekt de essen)
+der Bahnhofsvorsteher ; chefe de estação ; Plural: die Bahnhofsvorsteher
+das Messgerät ; instrumento de medição ; Plural: die Messgeräte
+die Weiche ; desvio, agulha de trilhos ; Plural: die Weichen
+die Wissenschaft ; ciência ; Plural: die Wissenschaften
+die Rechnung ; conta de restaurante, fatura ; Plural: die Rechnungen
+der Arm ; braço ; Plural: die Arme
+die Armut ; pobreza ; Sem plural
+Wie {{oft}} fährt der Zug ; Com que frequência o trem passa (wie oft)
+das Fleisch ; carne ; Sem plural
+Der Pilot {{landet}} das Flugzeug ; O piloto pousa o avião (landen)
+die Politik ; política ; Sem plural
+Können Sie das bitte {{wiederholen}} ; O senhor pode repetir isso, por favor (wiederholen)
+der Fernzug ; trem de longa distância ; Plural: -züge
+Er macht das Licht {{aus}} ; Ele apaga a luz (ausmachen separável)
+Ich bin {{einverstanden}} ; Eu concordo (einverstanden sein)
+die Berechnung ; cálculo ; Plural: die Berechnungen
+die Quelle ; fonte, nascente ; Plural: die Quellen
+Er {{muss}} früh aufstehen ; Ele precisa acordar cedo (müssen)
+das Ei ; ovo ; Plural: die Eier
+die Schule ; escola ; Plural: die Schulen
+das Meer ; mar ; Plural: die Meere
+der Stuhl ; cadeira ; Plural: die Stühle
+Sie {{wollte}} nach Hause gehen ; Ela queria ir para casa (Präteritum de wollen)
+Die Brücke ist aus {{Stahl}} gebaut ; A ponte é construída de aço (der Stahl)
+der Lastwagen ; caminhão ; Plural: die Lastwagen
+die Entscheidung ; decisão ; Plural: die Entscheidungen
+die Breite ; largura ; Plural: die Breiten
+Ich habe {{einen}} Bruder ; Eu tenho um irmão (Akkusativ masculino)
+der Kaffee ; café ; Plural: die Kaffees
+das Eisen ; ferro ; Sem plural
+das Elektroauto ; carro elétrico ; Plural: die Elektroautos
+das Tal ; vale ; Plural: die Täler
+Ich {{finde}} die Idee gut ; Eu acho a ideia boa (finden)
+das Gate ; portão de embarque ; Plural: die Gates
+die Treppe ; escada ; Plural: die Treppen
+Das ist {{mein}} Zug ; Esse é o meu trem (Nominativ masculino)
+das Land ; país, campo ; Plural: die Länder
+Meine Mutter {{kocht}} sehr gut ; Minha mãe cozinha muito bem (kochen)
+der Auspuff ; escapamento ; Plural: die Auspuffe
+das Kleid ; vestido ; Plural: die Kleider
+die Störung ; falha, perturbação ; Plural: die Störungen
+der Klimawandel ; mudança climática ; Sem plural
+Ich warte {{auf}} den Bus ; Eu espero o ônibus (warten auf + Akkusativ)
+die Antwort ; resposta ; Plural: die Antworten
+Es gibt {{einen}} Bahnhof in der Stadt ; Há uma estação na cidade (es gibt + Akkusativ)
+Der Zug {{hält}} nicht in Mainz ; O trem não para em Mainz (halten)
+Wie {{heißt}} das auf Deutsch ; Como se diz isso em alemão (heißen)
+der Antrieb ; propulsão, acionamento ; Plural: die Antriebe
+Ich habe keine Lust, heute {{zu}} arbeiten ; Não tenho vontade de trabalhar hoje (zu + infinitivo)
+die Mitfahrgelegenheit ; carona ; Plural: die Mitfahrgelegenheiten
+die Turbine ; turbina ; Plural: die Turbinen
+der Beifahrer ; passageiro do banco da frente ; Plural: die Beifahrer
+die Kleidung ; roupa ; Sem plural
+das Cockpit ; cabine de comando ; Plural: die Cockpits
+Er läuft {{durch}} den Park ; Ele corre pelo parque (durch + Akkusativ)
+Ich {{werde}} Pilot ; Eu vou me tornar piloto (werden)
+der Bahnübergang ; passagem de nível ; Plural: -übergänge
+die Wolle ; lã ; Sem plural
+Ich {{brauche}} Hilfe ; Eu preciso de ajuda (brauchen)
+der Krieg ; guerra ; Plural: die Kriege
+die Arbeit ; trabalho ; Plural: die Arbeiten
+Seit {{einem}} Jahr lerne ich Deutsch ; Há um ano estudo alemão (seit + Dativ)
+der Unterschied ; diferença ; Plural: die Unterschiede
+das Brot ; pão ; Plural: die Brote
+das Fenster ; janela ; Plural: die Fenster
+der Umstieg ; baldeação ; Plural: die Umstiege
+der Keller ; porão ; Plural: die Keller
+das Internet ; internet ; Sem plural
+der Garten ; jardim ; Plural: die Gärten
+Ich {{denke}} oft an dich ; Eu penso muito em você (denken)
+der Mond ; lua ; Plural: die Monde
+der Vulkan ; vulcão ; Plural: die Vulkane
+der Rückflug ; voo de volta ; Plural: -flüge
+die Blume ; flor ; Plural: die Blumen
+das Wetter ; tempo, clima ; Sem plural
+der Ozean ; oceano ; Plural: die Ozeane
+das Medikament ; remédio ; Plural: die Medikamente
+Der Flug fängt in einer Stunde {{an}} ; O voo começa em uma hora (anfangen separável)
+das Sofa ; sofá ; Plural: die Sofas
+der Fahrkartenautomat ; máquina de bilhetes ; Plural: die Fahrkartenautomaten
+Er {{hatte}} keine Zeit ; Ele não tinha tempo (Präteritum de haben)
+die Oberleitung ; rede aérea elétrica ; Plural: die Oberleitungen
+der Führerschein ; carteira de motorista ; Plural: die Führerscheine
+das Metall ; metal ; Plural: die Metalle
+die Waschmaschine ; máquina de lavar ; Plural: die Waschmaschinen
+Kannst du mir {{helfen}} ; Você pode me ajudar (helfen)
+der Zugführer ; chefe do trem ; Plural: die Zugführer
+Ich {{spreche}} ein bisschen Deutsch ; Eu falo um pouco de alemão (sprechen)
+der Kurs ; curso ; Plural: die Kurse
+Sie hat {{eine}} Schwester ; Ela tem uma irmã (Akkusativ feminino)
+das Rennen ; corrida ; Plural: die Rennen
+die Kultur ; cultura ; Plural: die Kulturen
+Ich {{liebe}} dich ; Eu te amo (lieben)
+der Zug ; trem ; Plural: die Züge
+das Flugzeug ; avião ; Plural: die Flugzeuge
+Ich {{war}} gestern krank ; Ontem eu estava doente (Präteritum de sein)
+das Bier ; cerveja ; Plural: die Biere
+Der Flug wurde {{annulliert}} ; O voo foi cancelado (annullieren)
+die Folge ; consequência ; Plural: die Folgen
+der Blinker ; seta ; Plural: die Blinker
+der Hangar ; hangar ; Plural: die Hangars
+Er {{fliegt}} morgen nach Wien ; Ele voa amanhã para Viena (fliegen)
+Die Preise {{sinken}} ; Os preços caem (sinken)
+{{Warum}} kommst du nicht ; Por que você não vem (warum)
+Heute ist es {{wärmer}} als gestern ; Hoje está mais quente que ontem (warm → wärmer)
+das Weltall ; universo, espaço ; Sem plural
+der Kombi ; perua ; Plural: die Kombis
+{{Wohin}} fährst du ; Para onde você vai (wohin)
+die Welle ; eixo, onda ; Plural: die Wellen
+das Gepäckband ; esteira de bagagem ; Plural: -bänder
+Wir haben {{euch}} gesehen ; Nós vimos vocês (euch = Akkusativ)
+Ich fahre lieber Zug {{als}} Auto ; Eu prefiro andar de trem do que de carro (lieber ... als)
+die Kartoffel ; batata ; Plural: die Kartoffeln
+der Markt ; mercado, feira ; Plural: die Märkte
+die Maschine ; máquina ; Plural: die Maschinen
+die Gepäckablage ; bagageiro ; Plural: die Gepäckablagen
+die Sicherheit ; segurança ; Sem plural
+die Federung ; suspensão ; Plural: die Federungen
+die Lokomotive ; locomotiva ; Plural: die Lokomotiven
+die Wüste ; deserto ; Plural: die Wüsten
+Ich habe Lust {{auf}} Pizza ; Eu estou com vontade de pizza (Lust haben auf)
+Ich wasche {{mir}} die Hände ; Eu lavo as minhas mãos (reflexivo Dativ)
+die Hose ; calça ; Plural: die Hosen
+Als Kind {{wohnte}} ich in Brasilien ; Quando criança, eu morava no Brasil (Präteritum de wohnen)
+Ich gehe {{zur}} Schule ; Eu vou à escola (zu + der = zur)
+der Kontrollturm ; torre de controle ; Plural: -türme
+die Batterie ; bateria ; Plural: die Batterien
+das Auge ; olho ; Plural: die Augen
+Ich {{kenne}} ihn schon lange ; Eu o conheço há muito tempo (kennen)
+Kannst du das bitte {{erklären}} ; Você pode explicar isso, por favor (erklären)
+der Faden ; fio, linha ; Plural: die Fäden
+die Möglichkeit ; possibilidade ; Plural: die Möglichkeiten
+der Fahrgast ; passageiro ; Plural: -gäste
+die Fläche ; área, superfície ; Plural: die Flächen
+Er {{vergisst}} nie ein Wort ; Ele nunca esquece uma palavra (vergessen)
+das Hemd ; camisa ; Plural: die Hemden
+die Erde ; Terra, terra ; Sem plural
+der Zuschauer ; espectador ; Plural: die Zuschauer
+die Säge ; serra ; Plural: die Sägen
+der Tunnel ; túnel ; Plural: die Tunnel
+der Schmerz ; dor ; Plural: die Schmerzen
+die Verspätung ; atraso ; Plural: die Verspätungen
+die Ausreise ; saída do país ; Plural: die Ausreisen
+der Ring ; anel ; Plural: die Ringe
+der Flug ; voo ; Plural: die Flüge
+die Versicherung ; seguro ; Plural: die Versicherungen
+die Fahrkarte ; passagem, bilhete ; Plural: die Fahrkarten
+die Tatsache ; fato ; Plural: die Tatsachen
+der Beruf ; profissão ; Plural: die Berufe
+das Gebäude ; prédio ; Plural: die Gebäude
+Ich möchte nach Berlin {{fahren}} ; Eu gostaria de ir para Berlim (modal + infinitivo)
+der Umzug ; mudança de casa ; Plural: die Umzüge
+der Bauch ; barriga ; Plural: die Bäuche
+das Ziel ; objetivo, destino ; Plural: die Ziele
+Sie {{entwickeln}} einen neuen Motor ; Eles desenvolvem um novo motor (entwickeln)
+der Fahrplan ; horário, tabela de horários ; Plural: -pläne
+die E-Mail ; e-mail ; Plural: die E-Mails
+das Leder ; couro ; Sem plural
+Wir fahren {{im}} Sommer nach Italien ; Nós vamos à Itália no verão (im + estação)
+der Baum ; árvore ; Plural: die Bäume
+das Fundament ; fundação ; Plural: die Fundamente
+Das Bild {{hängt}} an der Wand ; O quadro está pendurado na parede (hängen)
+Bitte {{schließen}} Sie die Tür ; Por favor, feche a porta (schließen)
+der Scheibenwischer ; limpador de para-brisa ; Plural: die Scheibenwischer
+das Fließband ; linha de montagem ; Plural: -bänder
+Die Flasche {{steht}} im Kühlschrank ; A garrafa está em pé na geladeira (stehen)
+Er arbeitet {{von}} Montag bis Freitag ; Ele trabalha de segunda a sexta (von ... bis)
+der Prototyp ; protótipo ; Plural: die Prototypen
+die Bremse ; freio ; Plural: die Bremsen
+der Monat ; mês ; Plural: die Monate
+der Arzt ; médico ; Plural: die Ärzte
+Wir sind {{pünktlich}} ; Nós estamos pontuais (pünktlich)
+das Gaspedal ; acelerador ; Plural: die Gaspedale
+der Kollege ; colega de trabalho ; Plural: die Kollegen
+Ich fahre {{mit}} dem Zug ; Eu vou de trem (mit + Dativ)
+das Reisebüro ; agência de viagens ; Plural: die Reisebüros
+die Entdeckung ; descoberta ; Plural: die Entdeckungen
+Ich {{erinnere}} mich an den Sommer ; Eu me lembro do verão (erinnern)
+das Atomkraftwerk ; usina nuclear ; Plural: die Atomkraftwerke
+der Handel ; comércio ; Sem plural
+die Abgase ; gases de escape ; Só plural
+die Jacke ; jaqueta ; Plural: die Jacken
+die Untersuchung ; investigação, exame ; Plural: die Untersuchungen
+der Stoff ; tecido, substância ; Plural: die Stoffe
+Ich {{rufe}} ein Taxi ; Eu chamo um táxi (rufen)
+der Treibstoff ; combustível ; Plural: die Treibstoffe
+der Zoll ; alfândega ; Sem plural
+das Fieber ; febre ; Sem plural
+der Draht ; arame, fio ; Plural: die Drähte
+die Strecke ; trecho, linha férrea ; Plural: die Strecken
+die Fahrtrichtung ; sentido da viagem ; Plural: die Fahrtrichtungen
+die Vergangenheit ; passado ; Sem plural
+die Zündkerze ; vela de ignição ; Plural: die Zündkerzen
+die Freundin ; amiga, namorada ; Plural: die Freundinnen
+Ich {{gehe}} jeden Tag zur Arbeit ; Eu vou ao trabalho todo dia (gehen)
+der Kopf ; cabeça ; Plural: die Köpfe
+die Produktion ; produção ; Plural: die Produktionen
+Wir haben {{kleine}} Kinder ; Nós temos filhos pequenos (plural sem artigo)
+die Durchsage ; aviso por alto-falante ; Plural: die Durchsagen
+der Pullover ; suéter ; Plural: die Pullover
+Ich freue {{mich}} ; Eu fico feliz (reflexivo Akkusativ)
+das Handy ; celular ; Plural: die Handys
+das Abendessen ; jantar ; Plural: die Abendessen
+die Wolke ; nuvem ; Plural: die Wolken
+Ich {{vermisse}} meine Familie ; Eu sinto falta da minha família (vermissen)
+der Bahnsteig ; plataforma de embarque ; Plural: die Bahnsteige
+die Kälte ; frio ; Sem plural
+der See ; lago ; Plural: die Seen
+Ich bin gestern ins Kino {{gegangen}} ; Ontem eu fui ao cinema (Perfekt de gehen, com sein)
+Bitte {{beachten}} Sie die Durchsage ; Por favor, atentem ao aviso (beachten)
+die Milch ; leite ; Sem plural
+die Ausstellung ; exposição ; Plural: die Ausstellungen
+der Lebenslauf ; currículo ; Plural: -läufe
+der Abflug ; partida de voo ; Plural: -flüge
+der Generator ; gerador ; Plural: die Generatoren
+die Verpackung ; embalagem ; Plural: die Verpackungen
+das Signal ; sinal ; Plural: die Signale
+der Hubschrauber ; helicóptero ; Plural: die Hubschrauber
+Er geht {{nach}} Hause ; Ele vai para casa (nach + Dativ)
+Ich helfe {{der}} Frau ; Eu ajudo a mulher (Dativ feminino)
+die Erkältung ; resfriado ; Plural: die Erkältungen
+die Insel ; ilha ; Plural: die Inseln
+Ich {{kann}} gut schwimmen ; Eu sei nadar bem (können)
+das Kabel ; cabo ; Plural: die Kabel
+Er {{räumt}} sein Zimmer auf ; Ele arruma o quarto dele (aufräumen)
+Ich bin {{zufrieden}} ; Eu estou satisfeito (zufrieden)
+Vielen {{Dank}} für Ihre Hilfe ; Muito obrigado pela sua ajuda (der Dank)
+der Diesel ; diesel ; Sem plural
+Ich {{habe}} einen Hund ; Eu tenho um cachorro (haben)
+der Supermarkt ; supermercado ; Plural: -märkte
+der Flugsteig ; portão de embarque ; Plural: die Flugsteige
+Er {{geht}} ins Kino ; Ele vai ao cinema (gehen)
+das Brötchen ; pãozinho ; Plural: die Brötchen
+der König ; rei ; Plural: die Könige
+das Gehirn ; cérebro ; Plural: die Gehirne
+Das ist der {{schnellste}} Zug ; Esse é o trem mais rápido (Superlativ)
+die Natur ; natureza ; Sem plural
+Es ist Viertel {{vor}} zehn ; São quinze para as dez (Viertel vor)
+das Gesicht ; rosto ; Plural: die Gesichter
+die Motorhaube ; capô ; Plural: die Motorhauben
+der Körper ; corpo ; Plural: die Körper
+das Kino ; cinema ; Plural: die Kinos
+Ich habe {{keine}} Zeit ; Eu não tenho tempo (kein, feminino)
+die Miete ; aluguel ; Plural: die Mieten
+das Motorrad ; moto ; Plural: -räder
+das Getriebe ; câmbio ; Plural: die Getriebe
+die Königin ; rainha ; Plural: die Königinnen
+das Salz ; sal ; Sem plural
+Er ist zu Hause {{geblieben}} ; Ele ficou em casa (Perfekt de bleiben, com sein)
+der Anruf ; ligação ; Plural: die Anrufe
+die Dokumentation ; documentário ; Plural: die Dokumentationen
+Sie {{hat}} keine Zeit ; Ela não tem tempo (haben)
+der Bus ; ônibus ; Plural: die Busse
+die Behörde ; órgão público, autoridade ; Plural: die Behörden
+die Hausaufgabe ; lição de casa ; Plural: die Hausaufgaben
+{{Seien}} Sie bitte leise ; Por favor, façam silêncio (imperativo de sein)
+der Luftraum ; espaço aéreo ; Plural: -räume
+das Denkmal ; monumento ; Plural: -mäler
+die Zeitung ; jornal ; Plural: die Zeitungen
+Sie spricht {{über}} ihre Arbeit ; Ela fala sobre o trabalho dela (sprechen über)
+die Luftfahrt ; aviação ; Sem plural
+{{Wie}} komme ich zum Flughafen ; Como chego ao aeroporto (wie)
+das Unternehmen ; empreendimento, empresa ; Plural: die Unternehmen
+die Sprache ; idioma ; Plural: die Sprachen
+die Zwiebel ; cebola ; Plural: die Zwiebeln
+die Tüte ; sacola ; Plural: die Tüten
+die Zukunft ; futuro ; Sem plural
+der Kunde ; cliente ; Plural: die Kunden
+Der Zug ist pünktlich {{angekommen}} ; O trem chegou pontualmente (Perfekt de ankommen)
+der Teig ; massa de pão, massa ; Plural: die Teige
+die Straße ; rua ; Plural: die Straßen
+Ich {{musste}} lange warten ; Eu tive que esperar muito (Präteritum de müssen)
+der Airbag ; airbag ; Plural: die Airbags
+der Wolf ; lobo ; Plural: die Wölfe
+die Bildung ; educação, formação ; Sem plural
+die Partei ; partido ; Plural: die Parteien
+das Ergebnis ; resultado ; Plural: die Ergebnisse
+die Wärme ; calor ; Sem plural
+die Idee ; ideia ; Plural: die Ideen
+Das Flugzeug {{startet}} in zehn Minuten ; O avião decola em dez minutos (starten)
+die Mütze ; gorro, boné ; Plural: die Mützen
+Es tut mir {{leid}} ; Eu sinto muito (leid tun)
+der Sensor ; sensor ; Plural: die Sensoren
+das Ladegerät ; carregador ; Plural: die Ladegeräte
+Ich warte {{vor}} dem Bahnhof ; Eu espero na frente da estação (vor + Dativ)
+der Widerstand ; resistência ; Plural: -stände
+Das {{Experiment}} hat funktioniert ; O experimento funcionou (das Experiment)
+die Nacht ; noite ; Plural: die Nächte
+Es gibt viele {{Probleme}} ; Há muitos problemas (es gibt + plural)
+die Schraubenmutter ; porca de parafuso ; Plural: die Schraubenmuttern
+Im Mittelalter {{lebten}} die Menschen auf dem Land ; Na Idade Média as pessoas viviam no campo (leben, Präteritum)
+Ich habe {{Angst}} vor dem Fliegen ; Eu tenho medo de voar (Angst haben vor)
+die Temperatur ; temperatura ; Plural: die Temperaturen
+Wir gehen ohne {{ihn}} ; Nós vamos sem ele (ohne + Akkusativ)
+Das Bild hängt {{an}} der Wand ; O quadro está na parede (Wo? + Dativ)
+Das Flugzeug fliegt {{über}} die Stadt ; O avião voa sobre a cidade (Wohin? + Akkusativ)
+die Medizin ; medicina ; Sem plural
+Wenn ich Zeit {{hätte}}, würde ich mehr reisen ; Se eu tivesse tempo, viajaria mais (Konjunktiv II)
+Ich fahre {{nicht}} nach Hause ; Eu não vou para casa (nicht + movimento)
+die Zeit ; tempo ; Plural: die Zeiten
+Das Flugzeug fliegt {{um}} acht Uhr ab ; O avião parte às oito horas (um + hora)
+Er stellt die Lampe {{neben}} das Bett ; Ele coloca a luminária ao lado da cama (Wohin? + Akkusativ)
+das Restaurant ; restaurante ; Plural: die Restaurants
+die Oma ; vovó ; Plural: die Omas
+Die Forscher haben etwas Neues {{entdeckt}} ; Os pesquisadores descobriram algo novo (entdecken)
+die Fluggesellschaft ; companhia aérea ; Plural: die Fluggesellschaften
+Das Auto {{gehört}} meinem Bruder ; O carro pertence ao meu irmão (gehören)
+der Mund ; boca ; Plural: die Münder
+Ich {{ziehe}} nächsten Monat um ; Eu me mudo no mês que vem (umziehen)
+das Gerüst ; andaime ; Plural: die Gerüste
+der Wal ; baleia ; Plural: die Wale
+die Revolution ; revolução ; Plural: die Revolutionen
+der Ingenieur ; engenheiro ; Plural: die Ingenieure
+die Formel ; fórmula ; Plural: die Formeln
+die Küche ; cozinha ; Plural: die Küchen
+Wir {{freuen}} uns auf den Urlaub ; Nós esperamos ansiosos pelas férias (sich freuen auf)
+die Karte ; cartão, mapa, ingresso ; Plural: die Karten
+der Auftrieb ; sustentação ; Sem plural
+die Gesundheit ; saúde ; Sem plural
+die Landung ; pouso ; Plural: die Landungen
+die Erklärung ; explicação ; Plural: die Erklärungen
+die Rennstrecke ; pista de corrida ; Plural: die Rennstrecken
+Sie ist nach Brasilien {{geflogen}} ; Ela voou para o Brasil (Perfekt de fliegen, com sein)
+das Pferd ; cavalo ; Plural: die Pferde
+Hier gilt {{Tempo}} 30 ; Aqui vale o limite de 30 km/h (Tempo 30)
+Er wohnt in einer {{kleinen}} Stadt ; Ele mora numa cidade pequena (Dativ feminino)
+die Annullierung ; cancelamento ; Plural: die Annullierungen
+der Hammer ; martelo ; Plural: die Hämmer
+die Brille ; óculos ; Plural: die Brillen
+das Lager ; rolamento, depósito ; Plural: die Lager
+Ich spreche {{mit}} meinem Chef ; Eu falo com meu chefe (sprechen mit)
+die Bevölkerung ; população ; Plural: die Bevölkerungen
+Der {{alte}} Mann liest ; O homem velho lê (adjetivo com der, Nominativ)
+Haben Sie {{einen}} Tisch für zwei Personen ; Vocês têm uma mesa para duas pessoas (einen Tisch)
+Wegen {{des}} Wetters bleiben wir hier ; Por causa do tempo ficamos aqui (wegen + Genitiv)
+die Haltestelle ; ponto de parada ; Plural: die Haltestellen
+die Schwimmweste ; colete salva-vidas ; Plural: die Schwimmwesten
+der Preis ; preço, prêmio ; Plural: die Preise
+die Schwester ; irmã ; Plural: die Schwestern
+Ich {{mag}} Züge ; Eu gosto de trens (mögen)
+die S-Bahn ; trem urbano ; Plural: die S-Bahnen
+Das {{kostet}} zehn Euro ; Isso custa dez euros (kosten)
+die Messung ; medição ; Plural: die Messungen
+Ich {{lese}} gern Bücher ; Eu gosto de ler livros (lesen)
+Das Auto {{springt}} nicht an ; O carro não dá partida (anspringen)
+Was {{bedeutet}} dieses Wort ; O que significa esta palavra (bedeuten)
+Die Kinder {{spielen}} im Garten ; As crianças brincam no jardim (spielen)
+{{Obwohl}} er müde ist, arbeitet er weiter ; Embora esteja cansado, ele continua trabalhando (obwohl)
+der Stahl ; aço ; Plural: die Stähle
+das Geld ; dinheiro ; Sem plural
+der Morgen ; manhã ; Plural: die Morgen
+Wir {{fliegen}} über die Alpen ; Nós voamos sobre os Alpes (fliegen)
+{{Was}} kostet das ; Quanto custa isso (was)
+{{Bevor}} ich gehe, trinke ich einen Kaffee ; Antes de ir, eu tomo um café (bevor)
+Ich sehe {{ihn}} jeden Tag ; Eu o vejo todo dia (pronome Akkusativ)
+Wo ist {{dein}} Handy ; Onde está seu celular (Nominativ neutro)
+Die Tür {{öffnet}} sich automatisch ; A porta se abre automaticamente (öffnen)
+die Überschwemmung ; enchente ; Plural: die Überschwemmungen
+das Volk ; povo ; Plural: die Völker
+die Tochter ; filha ; Plural: die Töchter
+der Wissenschaftler ; cientista ; Plural: die Wissenschaftler
+das Fahrrad ; bicicleta ; Plural: -räder
+die Aufgabe ; tarefa, exercício ; Plural: die Aufgaben
+die Technik ; técnica, tecnologia ; Sem plural
+der Anhänger ; reboque ; Plural: die Anhänger
+{{Siehst}} du den Zug dort ; Você vê o trem ali (sehen)
+Sie {{heiraten}} im Sommer ; Eles se casam no verão (heiraten)
+das Passagierflugzeug ; avião de passageiros ; Plural: die Passagierflugzeuge
+die Adresse ; endereço ; Plural: die Adressen
+das Gepäck ; bagagem ; Sem plural
+Wir sind {{in}} der Stadt ; Nós estamos na cidade (Wo? + Dativ)
+der Strom ; eletricidade, corrente ; Sem plural
+das Werkzeug ; ferramenta ; Plural: die Werkzeuge
+Ich {{hätte}} gern ein Bier ; Eu queria uma cerveja (hätte gern = Konjunktiv II)
+Das Geschenk ist {{von}} meiner Mutter ; O presente é da minha mãe (von + Dativ)
+die Abfahrt ; partida ; Plural: die Abfahrten
+das Glas ; vidro ; Plural: die Gläser
+der Hund ; cachorro ; Plural: die Hunde
+Ich {{nehme}} den Bus ; Eu pego o ônibus (nehmen)
+die Socke ; meia ; Plural: die Socken
+der Bär ; urso ; Plural: die Bären
+der Herd ; fogão ; Plural: die Herde
+das Gewicht ; peso ; Plural: die Gewichte
+Du {{kannst}} mir helfen ; Você pode me ajudar (können)
+der Platz ; praça, lugar ; Plural: die Plätze
+das Bein ; perna ; Plural: die Beine
+das Bad ; banheiro ; Plural: die Bäder
+das Modell ; modelo ; Plural: die Modelle
+der Fahrpreis ; preço da passagem ; Plural: die Fahrpreise
+der Hauptbahnhof ; estação central ; Plural: -höfe
+das Schlafzimmer ; quarto de dormir ; Plural: die Schlafzimmer
+Der Zug hat zehn Minuten {{Verspätung}} ; O trem tem dez minutos de atraso (Verspätung)
+der Wald ; floresta ; Plural: die Wälder
+Ich bleibe zu Hause, {{weil}} ich krank bin ; Eu fico em casa porque estou doente (weil: verbo no fim)
+der Verbrauch ; consumo ; Sem plural
+die Universität ; universidade ; Plural: die Universitäten
+der Zucker ; açúcar ; Sem plural
+das Krankenhaus ; hospital ; Plural: -häuser
+die Sicherheitskontrolle ; controle de segurança ; Plural: die Sicherheitskontrollen
+die Erfahrung ; experiência ; Plural: die Erfahrungen
+Das ist mir {{egal}} ; Para mim tanto faz (egal)
+Ich danke {{dem}} Lehrer ; Eu agradeço ao professor (Dativ masculino)
+Es ist {{halb}} drei ; São duas e meia (halb drei = 2:30)
+die Tante ; tia ; Plural: die Tanten
+Die Maschine wird mit Strom {{betrieben}} ; A máquina funciona com eletricidade (betreiben)
+die Kette ; corrente ; Plural: die Ketten
+der Schalter ; interruptor ; Plural: die Schalter
+der Wein ; vinho ; Plural: die Weine
+Ich komme {{aus}} Brasilien ; Eu venho do Brasil (aus + Dativ)
+der Motor ; motor ; Plural: die Motoren
+die Gesellschaft ; sociedade ; Plural: die Gesellschaften
+die Pflanze ; planta ; Plural: die Pflanzen
+die Krankheit ; doença ; Plural: die Krankheiten
+{{Welcher}} Zug fährt nach Hamburg ; Qual trem vai para Hamburgo (welcher)
+Ich {{trinke}} jeden Morgen Kaffee ; Eu bebo café toda manhã (trinken)
+Der Motor {{läuft}} ruhig ; O motor funciona suavemente (laufen)
+die Veränderung ; mudança ; Plural: die Veränderungen
+das Drehmoment ; torque ; Plural: die Drehmomente
+Ich habe das nicht {{verstanden}} ; Eu não entendi isso (Perfekt de verstehen)
+die Dicke ; espessura ; Plural: die Dicken
+das Foto ; foto ; Plural: die Fotos
+der Herbst ; outono ; Plural: die Herbste
+Du {{fährst}} zu schnell ; Você dirige rápido demais (fahren)
+der Parkplatz ; vaga, estacionamento ; Plural: -plätze
+das Netz ; rede ; Plural: die Netze
+der Termin ; compromisso, consulta marcada ; Plural: die Termine
+der Frieden ; paz ; Sem plural
+die Tür ; porta ; Plural: die Türen
+das Bett ; cama ; Plural: die Betten
+Dieser Zug fährt {{nach}} Frankfurt ; Este trem vai para Frankfurt (nach + cidade)
+Der Ingenieur {{berechnet}} die Belastung ; O engenheiro calcula a carga (berechnen)
+Ich {{bleibe}} heute zu Hause ; Eu fico em casa hoje (bleiben)
+Wir haben fünf Stunden {{Aufenthalt}} ; Nós temos cinco horas de escala (der Aufenthalt)
+die Herstellung ; fabricação ; Sem plural
+der Balkon ; varanda ; Plural: die Balkone
+Ich ziehe die Jacke {{an}} ; Eu visto a jaqueta (anziehen separável)
+der Kran ; guindaste ; Plural: die Kräne
+{{Während}} ich koche, hört er Musik ; Enquanto eu cozinho, ele ouve música (während)
+die Toleranz ; tolerância ; Plural: die Toleranzen
+das Stellwerk ; torre de controle ferroviário ; Plural: die Stellwerke
+der Maßstab ; escala ; Plural: -stäbe
+die Luft ; ar ; Plural: die Lüfte
+Das ist der Zug, {{mit}} dem ich fahre ; Esse é o trem no qual eu vou (Relativsatz com preposição)
+der Abend ; noite, fim de tarde ; Plural: die Abende
+der Lokführer ; maquinista ; Plural: die Lokführer
+das Material ; material ; Plural: die Materialien
+das Wochenende ; fim de semana ; Plural: die Wochenenden
+die Fertigung ; fabricação ; Sem plural
+das Obst ; frutas ; Sem plural
+Ich gebe {{ihr}} das Buch ; Eu dou o livro a ela (pronome Dativ)
+das Wissen ; conhecimento ; Sem plural
+der Flugbegleiter ; comissário de bordo ; Plural: die Flugbegleiter
+Ich {{treffe}} meine Freunde am Samstag ; Eu encontro meus amigos no sábado (treffen)
+die Decke ; teto, cobertor ; Plural: die Decken
+der Käse ; queijo ; Plural: die Käse
+die Zeitverschiebung ; diferença de fuso horário ; Plural: die Zeitverschiebungen
+die Platte ; placa, chapa ; Plural: die Platten
+die Hilfe ; ajuda ; Plural: die Hilfen
+das Ventil ; válvula ; Plural: die Ventile
+Das ist das Auto {{meines}} Vaters ; Esse é o carro do meu pai (Genitiv)
+der Sprecher ; narrador, porta-voz ; Plural: die Sprecher
+Die Temperatur {{steigt}} schnell ; A temperatura sobe rápido (steigen)
+das Benzin ; gasolina ; Sem plural
+der Zusammenhang ; relação, contexto ; Plural: -hänge
+Das ist nicht {{schwer}} ; Isso não é difícil (schwer)
+der Mantel ; casaco ; Plural: die Mäntel
+Ich {{höre}} gern Musik ; Eu gosto de ouvir música (hören)
+die Firma ; empresa ; Plural: die Firmen
+Er sieht sehr müde {{aus}} ; Ele parece muito cansado (aussehen separável)
+Die Dokumentation {{zeigt}} das Leben im Wald ; O documentário mostra a vida na floresta (zeigen)
+der Pilot ; piloto ; Plural: die Piloten
+die Arbeitslosigkeit ; desemprego ; Sem plural
+die Freiheit ; liberdade ; Plural: die Freiheiten
+das Frühstück ; café da manhã ; Plural: die Frühstücke
+der Luftdruck ; pressão atmosférica ; Sem plural
+Ich habe lange {{geschlafen}} ; Eu dormi muito (Perfekt de schlafen)
+der Fluss ; rio ; Plural: die Flüsse
+der Start ; decolagem, início ; Plural: die Starts
+Wir müssen eine {{Lösung}} finden ; Nós temos que encontrar uma solução (die Lösung)
+die Kugel ; esfera, bola ; Plural: die Kugeln
+das Gedächtnis ; memória ; Plural: die Gedächtnisse
+der Himmel ; céu ; Sem plural
+Ich {{kaufe}} jeden Samstag ein ; Eu faço compras todo sábado (einkaufen)
+die Werkstatt ; oficina ; Plural: -stätten
+der Gast ; convidado, hóspede ; Plural: die Gäste
+der Chef ; chefe ; Plural: die Chefs
+das Mittagessen ; almoço ; Plural: die Mittagessen
+Ich {{lege}} das Buch auf den Tisch ; Eu coloco o livro deitado na mesa (legen)
+das Rathaus ; prefeitura ; Plural: -häuser
+die Verbindung ; ligação, conexão ; Plural: die Verbindungen
+die Datei ; arquivo ; Plural: die Dateien
+das Hähnchen ; frango ; Plural: die Hähnchen
+der Kühlschrank ; geladeira ; Plural: -schränke
+Ich {{bin}} müde ; Eu estou cansado (sein)
+der Jetlag ; jet lag ; Sem plural
+das Öl ; óleo ; Plural: die Öle
+Wir {{haben}} Hunger ; Nós estamos com fome (haben)
+der Fahrschein ; bilhete de transporte ; Plural: die Fahrscheine
+Ihr {{seid}} sehr nett ; Vocês são muito legais (sein)
+die Familie ; família ; Plural: die Familien
+die Fahrschule ; autoescola ; Plural: die Fahrschulen
+Das Haus, {{das}} ich kaufe, ist alt ; A casa que eu compro é velha (Relativpronomen neutro)
+das Abteil ; compartimento ; Plural: die Abteile
+die Stelle ; vaga de emprego, lugar ; Plural: die Stellen
+die Bedeutung ; significado, importância ; Plural: die Bedeutungen
+die Stunde ; hora ; Plural: die Stunden
+das Tier ; animal ; Plural: die Tiere
+das Formular ; formulário ; Plural: die Formulare
+die Kreuzung ; cruzamento ; Plural: die Kreuzungen
+der Lehrer ; professor ; Plural: die Lehrer
+die Genauigkeit ; precisão ; Sem plural
+der Kunststoff ; plástico ; Plural: die Kunststoffe
+der Unfall ; acidente ; Plural: die Unfälle
+die Epoche ; época, era ; Plural: die Epochen
+die Hand ; mão ; Plural: die Hände
+der Prozessor ; processador ; Plural: die Prozessoren
+Er {{ist}} Ingenieur ; Ele é engenheiro (sein)
+Er arbeitet viel, {{aber}} er ist nie müde ; Ele trabalha muito, mas nunca está cansado (aber: sem inversão)
+der Planet ; planeta ; Plural: die Planeten
+{{Woher}} kommst du ; De onde você vem (woher)
+der Sitzplatz ; assento ; Plural: -plätze
+Ich {{interessiere}} mich für Technik ; Eu me interesso por tecnologia (sich interessieren)
+der Anschluss ; conexão, baldeação ; Plural: die Anschlüsse
+Ich {{vergesse}} oft meine Schlüssel ; Eu esqueço minhas chaves com frequência (vergessen)
+die Industrie ; indústria ; Plural: die Industrien
+Der Zug ist schneller {{als}} das Auto ; O trem é mais rápido que o carro (Komparativ + als)
+der Hunger ; fome ; Sem plural
+die Länge ; comprimento ; Plural: die Längen
+Der Zug {{fährt}} gleich ab ; O trem parte já já (abfahren)
+Wir sind nach Berlin {{gefahren}} ; Nós fomos a Berlim (Perfekt de fahren, com sein)
+die Speisekarte ; cardápio ; Plural: die Speisekarten
+die Bordkarte ; cartão de embarque ; Plural: die Bordkarten
+die Kühlung ; refrigeração ; Plural: die Kühlungen
+die Wahrheit ; verdade ; Plural: die Wahrheiten
+der Fortschritt ; progresso ; Plural: die Fortschritte
+die Scheibe ; vidro, janela do carro ; Plural: die Scheiben
+das Segelflugzeug ; planador ; Plural: die Segelflugzeuge
+der Schuh ; sapato ; Plural: die Schuhe
+Was ist {{passiert}} ; O que aconteceu (Perfekt de passieren, com sein)
+der Koffer ; mala ; Plural: die Koffer
+Das ist ein {{gutes}} Buch ; Esse é um bom livro (ein + neutro)
+Ich muss nicht {{arbeiten}} ; Eu não preciso trabalhar (modal + infinitivo no fim)
+Ich {{probiere}} das Kleid an ; Eu experimento o vestido (anprobieren)
+der Wunsch ; desejo ; Plural: die Wünsche
+das Loch ; buraco ; Plural: die Löcher
+Ich träume {{von}} einem Haus ; Eu sonho com uma casa (träumen von)
+der Rennwagen ; carro de corrida ; Plural: die Rennwagen
+Das ist ein Geschenk {{für}} dich ; Isso é um presente para você (für + Akkusativ)
+die Flucht ; fuga ; Sem plural
+das Jahrhundert ; século ; Plural: die Jahrhunderte
+Der Zug ist {{verspätet}} ; O trem está atrasado (verspätet)
+An deiner {{Stelle}} würde ich das nicht tun ; No seu lugar, eu não faria isso (an deiner Stelle)
+Ich lege das Buch {{auf}} den Tisch ; Eu coloco o livro sobre a mesa (Wohin? + Akkusativ)
+Ich liebe {{meine}} Familie ; Eu amo minha família (Akkusativ feminino)
+Wir {{konnten}} nicht kommen ; Nós não pudemos vir (Präteritum de können)
+Ich {{lade}} das Handy auf ; Eu carrego o celular (aufladen)
+Du {{hast}} recht ; Você tem razão (haben)
+Ich muss {{tanken}} ; Eu preciso abastecer (tanken)
+die Stadt ; cidade ; Plural: die Städte
+der Notausgang ; saída de emergência ; Plural: -gänge
+der Schnee ; neve ; Sem plural
+die Hupe ; buzina ; Plural: die Hupen
+die Baustelle ; obra ; Plural: die Baustellen
+der Gletscher ; geleira ; Plural: die Gletscher
+der Tee ; chá ; Plural: die Tees
+die Erziehung ; educação de crianças ; Sem plural
+die Bibliothek ; biblioteca ; Plural: die Bibliotheken
+das Gesetz ; lei ; Plural: die Gesetze
+der Einwohner ; habitante ; Plural: die Einwohner
+die Sendung ; programa de TV, transmissão ; Plural: die Sendungen
+das Museum ; museu ; Plural: die Museen
+die Apotheke ; farmácia ; Plural: die Apotheken
+Wir {{steigen}} in Köln um ; Nós fazemos baldeação em Colônia (umsteigen)
+die Meinung ; opinião ; Plural: die Meinungen
+Sie {{liest}} die Zeitung ; Ela lê o jornal (lesen)
+die Tankstelle ; posto de gasolina ; Plural: die Tankstellen
+Ich weiß nicht, {{ob}} er kommt ; Eu não sei se ele vem (ob = se, dúvida)
+{{Wer}} ist das ; Quem é esse (wer)
+die Uhr ; relógio, hora ; Plural: die Uhren
+Der Zug hat {{Verspätung}} ; O trem está atrasado (Verspätung haben)
+der Würfel ; cubo, dado ; Plural: die Würfel
+die Sonne ; sol ; Plural: die Sonnen
+Wir {{wohnen}} in einer kleinen Wohnung ; Nós moramos num apartamento pequeno (wohnen)
+das Kraftwerk ; usina de energia ; Plural: die Kraftwerke
+die Landstraße ; estrada rural ; Plural: die Landstraßen
+{{Sprichst}} du Deutsch ; Você fala alemão (sprechen)
+der Konflikt ; conflito ; Plural: die Konflikte
+das Phänomen ; fenômeno ; Plural: die Phänomene
+die Flasche ; garrafa ; Plural: die Flaschen
+Ich denke {{an}} meine Familie ; Eu penso na minha família (denken an + Akkusativ)
+Wir {{essen}} um sieben Uhr ; Nós comemos às sete (essen)
+die Einreise ; entrada no país ; Plural: die Einreisen
+die Wirtschaft ; economia ; Sem plural
+Ich {{weiß}} es nicht ; Eu não sei (wissen)
+der Husten ; tosse ; Sem plural
+die Lösung ; solução ; Plural: die Lösungen
+der Bericht ; relatório, reportagem ; Plural: die Berichte
+das Gewitter ; tempestade ; Plural: die Gewitter
+Ich {{fahre}} mit dem Zug nach München ; Eu vou de trem para Munique (fahren)
+das Herz ; coração ; Plural: die Herzen
+Ich {{lerne}} jeden Tag Deutsch ; Eu estudo alemão todo dia (lernen)
+der Hals ; pescoço, garganta ; Plural: die Hälse
+die Beschleunigung ; aceleração ; Plural: die Beschleunigungen
+der Spiegel ; espelho ; Plural: die Spiegel
+Der Mann, {{der}} dort steht, ist mein Chef ; O homem que está ali é meu chefe (Relativpronomen masc.)
+der Gang ; corredor, marcha ; Plural: die Gänge
+der Fisch ; peixe ; Plural: die Fische
+Heute ist {{Montag}} ; Hoje é segunda-feira (dias da semana)
+die Form ; forma, molde ; Plural: die Formen
+das Mittelalter ; Idade Média ; Sem plural
+das Stromnetz ; rede elétrica ; Plural: die Stromnetze
+das Passwort ; senha ; Plural: die Passwörter
+der Tank ; tanque ; Plural: die Tanks
+Ich komme {{am}} Montag ; Eu venho na segunda-feira (am + dia)
+die U-Bahn ; metrô ; Plural: die U-Bahnen
+der Mann ; homem, marido ; Plural: die Männer
+die Zeichnung ; desenho ; Plural: die Zeichnungen
+Wenn ich ein Pilot {{wäre}}, würde ich um die Welt fliegen ; Se eu fosse piloto, voaria pelo mundo (Konjunktiv II)
+die Regierung ; governo ; Plural: die Regierungen
+das Jahrzehnt ; década ; Plural: die Jahrzehnte
+die Limousine ; sedã ; Plural: die Limousinen
+der Onkel ; tio ; Plural: die Onkel
+Wir kaufen heute {{ein}} ; Nós fazemos compras hoje (einkaufen separável)
+der Zahn ; dente ; Plural: die Zähne
+das Volumen ; volume ; Plural: die Volumen
+die Flüssigkeit ; líquido ; Plural: die Flüssigkeiten
+die Windkraftanlage ; aerogerador ; Plural: die Windkraftanlagen
+Das ist {{besser}} als nichts ; Isso é melhor do que nada (gut → besser)
+Die Mauer {{fiel}} im Jahr 1989 ; O muro caiu em 1989 (fallen, Präteritum)
+die Landebahn ; pista de pouso ; Plural: die Landebahnen
+der Schlafwagen ; vagão-dormitório ; Plural: die Schlafwagen
+die Schraube ; parafuso ; Plural: die Schrauben
+der Flughafen ; aeroporto ; Plural: -häfen
+das Erdbeben ; terremoto ; Plural: die Erdbeben
+Sie {{läuft}} jeden Morgen im Park ; Ela corre todo dia no parque pela manhã (laufen)
+der Gedanke ; pensamento ; Plural: die Gedanken
+der Roller ; patinete, scooter ; Plural: die Roller
+Sie {{schläft}} acht Stunden ; Ela dorme oito horas (schlafen)
+die Dichtung ; vedação ; Plural: die Dichtungen
+der Bohrer ; broca, furadeira ; Plural: die Bohrer
+der Rohstoff ; matéria-prima ; Plural: die Rohstoffe
+die Woche ; semana ; Plural: die Wochen
+Ich {{glaube}}, das stimmt ; Eu acho que isso é verdade (glauben)
+die Information ; informação ; Plural: die Informationen
+Wie {{lange}} dauert die Fahrt ; Quanto tempo dura a viagem (wie lange)
+der Defekt ; defeito ; Plural: die Defekte
+die Tasche ; bolsa, bolso ; Plural: die Taschen
+der Erfolg ; sucesso ; Plural: die Erfolge
+der Feiertag ; feriado ; Plural: die Feiertage
+die Eltern ; pais ; Só plural
+der Kreisverkehr ; rotatória ; Plural: die Kreisverkehre
+der Wirkungsgrad ; eficiência, rendimento ; Plural: die Wirkungsgrade
+der Sohn ; filho ; Plural: die Söhne
+die Bremsscheibe ; disco de freio ; Plural: die Bremsscheiben
+Er hat mir {{geholfen}} ; Ele me ajudou (Perfekt de helfen)
+der Ofen ; forno ; Plural: die Öfen
+die Piste ; pista ; Plural: die Pisten
+der Scheinwerfer ; farol ; Plural: die Scheinwerfer
+der Tisch ; mesa ; Plural: die Tische
+Er {{studiert}} Maschinenbau ; Ele estuda engenharia mecânica (studieren)
+Was {{machst}} du am Wochenende ; O que você faz no fim de semana (machen)
+Ich rufe dich an, {{sobald}} ich zu Hause bin ; Eu te ligo assim que chegar em casa (sobald)
+der Durst ; sede ; Sem plural
+die Tomate ; tomate ; Plural: die Tomaten
+das Problem ; problema ; Plural: die Probleme
+{{Gern}} geschehen ; De nada (gern geschehen)
+Die Brücke {{wurde}} 1950 gebaut ; A ponte foi construída em 1950 (Passiv Präteritum)
+der Frühling ; primavera ; Plural: die Frühlinge
+das Auto ; carro ; Plural: die Autos
+das Gehalt ; salário ; Plural: die Gehälter
+der Fuß ; pé ; Plural: die Füße
+der Gummi ; borracha ; Plural: die Gummis
+die Flugsicherung ; controle de tráfego aéreo ; Sem plural
+der Schraubenzieher ; chave de fenda ; Plural: die Schraubenzieher
+Ich gehe {{zum}} Arzt ; Eu vou ao médico (zu + dem = zum)
+die Konstruktion ; construção, projeto ; Plural: die Konstruktionen
+die Einwanderung ; imigração ; Plural: die Einwanderungen
+die Grenze ; fronteira, limite ; Plural: die Grenzen
+die Wahl ; eleição, escolha ; Plural: die Wahlen
+Der Zug {{wurde}} repariert ; O trem foi consertado (Passiv Präteritum)
+die Reparatur ; conserto ; Plural: die Reparaturen
+Er hat {{kein}} Auto ; Ele não tem carro (kein = não + substantivo)
+Ich habe {{mehr}} Zeit als du ; Eu tenho mais tempo que você (viel → mehr)
+Das Flugzeug befindet sich im {{Landeanflug}} ; O avião está em aproximação para pouso (der Landeanflug)
+Bitte {{steigen}} Sie hier aus ; Por favor, desça aqui (aussteigen)
+die Kupplung ; embreagem ; Plural: die Kupplungen
+der Bildschirm ; tela ; Plural: die Bildschirme
+das Bußgeld ; multa ; Plural: die Bußgelder
+Hier {{darf}} man nicht rauchen ; Aqui não se pode fumar (dürfen)
+das Fahrwerk ; trem de pouso ; Plural: die Fahrwerke
+der Algorithmus ; algoritmo ; Plural: die Algorithmen
+der Check-in ; check-in ; Plural: die Check-ins
+der Reifen ; pneu ; Plural: die Reifen
+die Steuerung ; controle ; Plural: die Steuerungen
+die Minderheit ; minoria ; Plural: die Minderheiten
+der Bahnhof ; estação de trem ; Plural: die Bahnhöfe
+das Zimmer ; quarto, cômodo ; Plural: die Zimmer
+{{Wann}} fährt der nächste Zug ; Quando parte o próximo trem (wann)
+Er {{sitzt}} am Fenster ; Ele está sentado na janela (sitzen)
+der Schraubenschlüssel ; chave inglesa ; Plural: die Schraubenschlüssel
+Ich bin {{gegen}} diesen Plan ; Eu sou contra esse plano (gegen + Akkusativ)
+die Grammatik ; gramática ; Plural: die Grammatiken
+das Feuer ; fogo ; Plural: die Feuer
+der Stau ; engarrafamento ; Plural: die Staus
+Ich {{verstehe}} das nicht ; Eu não entendo isso (verstehen)
+die Startbahn ; pista de decolagem ; Plural: die Startbahnen
+Was {{passiert}} hier ; O que está acontecendo aqui (passieren)
+die Passkontrolle ; controle de passaporte ; Plural: die Passkontrollen
+der Fensterplatz ; assento na janela ; Plural: -plätze
+{{Komm}} bitte schnell ; Venha rápido, por favor (imperativo du)
+das Interview ; entrevista ; Plural: die Interviews
+die Butter ; manteiga ; Sem plural
+Bitte {{sprechen}} Sie langsam ; Por favor, fale devagar (imperativo Sie)
+Ich habe gestern einen Film {{gesehen}} ; Ontem eu vi um filme (Perfekt de sehen)
+das Jahr ; ano ; Plural: die Jahre
+die Kraft ; força ; Plural: die Kräfte
+Ich {{rufe}} dich später an ; Eu te ligo depois (anrufen)
+Ich {{schreibe}} dir eine E-Mail ; Eu te escrevo um e-mail (schreiben)
+die Gelegenheit ; oportunidade ; Plural: die Gelegenheiten
+der Kaiser ; imperador ; Plural: die Kaiser
+die Nudel ; macarrão ; Plural: die Nudeln
+der Druck ; pressão ; Plural: die Drücke
+Ich {{bestelle}} eine Suppe ; Eu peço uma sopa (bestellen)
+Das Auto wird in Deutschland {{gebaut}} ; O carro é construído na Alemanha (Passiv: werden + Partizip II)
+Der Zug fährt um acht {{ab}} ; O trem parte às oito (abfahren separável)
+der Nachteil ; desvantagem ; Plural: die Nachteile
+der Notfall ; emergência ; Plural: -fälle
+Ich {{will}} Deutsch lernen ; Eu quero aprender alemão (wollen)
+die Nase ; nariz ; Plural: die Nasen
+Er {{repariert}} das Auto ; Ele conserta o carro (reparieren)
+die Ecke ; esquina ; Plural: die Ecken
+die Fabrik ; fábrica ; Plural: die Fabriken
+die Ampel ; semáforo ; Plural: die Ampeln
+der Rücken ; costas ; Plural: die Rücken
+Er {{isst}} kein Fleisch ; Ele não come carne (essen)
+Hier {{wird}} Deutsch gesprochen ; Aqui se fala alemão (Passiv)
+der Staat ; Estado ; Plural: die Staaten
+die Geschwindigkeit ; velocidade ; Plural: die Geschwindigkeiten
+das Gleisbett ; leito dos trilhos ; Plural: die Gleisbetten
+Ich bin {{nicht}} müde ; Eu não estou cansado (nicht com adjetivo)
+das Lenkrad ; volante ; Plural: -räder
+Er {{antwortet}} nicht ; Ele não responde (antworten)
+die Erfindung ; invenção ; Plural: die Erfindungen
+das Büro ; escritório ; Plural: die Büros
+die Wirkung ; efeito ; Plural: die Wirkungen
+Er sagt {{uns}} die Wahrheit ; Ele nos diz a verdade (uns = Dativ)
+das Rezept ; receita médica, receita culinária ; Plural: die Rezepte
+der Flüchtling ; refugiado ; Plural: die Flüchtlinge
+der Schaffner ; cobrador, fiscal de trem ; Plural: die Schaffner
+die Höchstgeschwindigkeit ; velocidade máxima ; Plural: die Höchstgeschwindigkeiten
+der Student ; estudante universitário ; Plural: die Studenten
+{{Warte}} auf mich ; Espere por mim (imperativo du)
+die Theorie ; teoria ; Plural: die Theorien
+Er ist so groß {{wie}} sein Vater ; Ele é tão alto quanto o pai (so ... wie)
+die Mauer ; muro ; Plural: die Mauern
+Wir {{sind}} zu Hause ; Nós estamos em casa (sein)
+der Einkauf ; compra ; Plural: die Einkäufe
+die Wartung ; manutenção ; Plural: die Wartungen
+Er {{weiß}} alles über Flugzeuge ; Ele sabe tudo sobre aviões (wissen)
+Er kauft {{ein}} Auto ; Ele compra um carro (Akkusativ neutro)
+Könnten Sie mir {{bitte}} helfen ; O senhor poderia me ajudar, por favor (Höflichkeit)
+Wir {{kommen}} aus Brasilien ; Nós viemos do Brasil (kommen)
+das Gleis ; trilho, plataforma ; Plural: die Gleise
+das Tempolimit ; limite de velocidade ; Plural: die Tempolimits
+der Computer ; computador ; Plural: die Computer
+die Besatzung ; tripulação ; Plural: die Besatzungen
+Die Firma {{baut}} neue Züge ; A empresa constrói trens novos (bauen)
+Die Haltestelle ist {{hinter}} dem Haus ; O ponto fica atrás da casa (Wo? + Dativ)
+die Mischung ; mistura ; Plural: die Mischungen
+der Träger ; viga ; Plural: die Träger
+Ich habe meinen Schlüssel {{verloren}} ; Eu perdi minha chave (Perfekt de verlieren)
+Darf ich dich etwas {{fragen}} ; Posso te perguntar uma coisa (fragen)
+Kann ich mit Karte {{bezahlen}} ; Posso pagar com cartão (bezahlen)
+die Brennstoffzelle ; célula de combustível ; Plural: die Brennstoffzellen
+das Reich ; império, reino ; Plural: die Reiche
+der Keilriemen ; correia ; Plural: die Keilriemen
+der Güterzug ; trem de carga ; Plural: -züge
+der Schlüssel ; chave ; Plural: die Schlüssel
+Wenn es regnet, {{bleibe}} ich zu Hause ; Quando chove, eu fico em casa (wenn: verbo logo depois da vírgula)
+Einmal {{hin}} und zurück bitte ; Ida e volta, por favor (hin und zurück)
+die Solarzelle ; célula solar ; Plural: die Solarzellen
+die Linie ; linha ; Plural: die Linien
+die Küste ; costa ; Plural: die Küsten
+Ich {{möchte}} einen Kaffee ; Eu gostaria de um café (möchten)
+Entschuldigung, {{wo}} ist der Bahnhof ; Com licença, onde fica a estação (wo)
+Ich sehe {{den}} Mann ; Eu vejo o homem (Akkusativ masculino)
+das Gemüse ; legumes, verduras ; Sem plural
+Es ist wichtig, jeden Tag {{zu}} üben ; É importante praticar todo dia (zu + infinitivo)
+das Geschäft ; loja, negócio ; Plural: die Geschäfte
+die Kasse ; caixa registradora ; Plural: die Kassen
+der Wagen ; vagão, carro ; Plural: die Wagen
+Du {{musst}} dich beeilen ; Você precisa se apressar (sich beeilen)
+Ich {{warte}} auf den Zug ; Eu espero o trem (warten)
+Er {{lacht}} den ganzen Tag ; Ele ri o dia inteiro (lachen)
+die Seilbahn ; teleférico ; Plural: die Seilbahnen
+Das ist {{wichtig}} ; Isso é importante (wichtig)
+Er hat {{keinen}} Hunger ; Ele não está com fome (kein, Akkusativ masculino)
+Wie {{viel}} kostet die Fahrkarte ; Quanto custa a passagem (wie viel)
+Sie {{weint}} vor Freude ; Ela chora de alegria (weinen)
+die Flughöhe ; altitude de voo ; Plural: die Flughöhen
+der Regen ; chuva ; Sem plural
+die Zahnradbahn ; trem de cremalheira ; Plural: die Zahnradbahnen
+Ich {{muss}} heute arbeiten ; Eu preciso trabalhar hoje (müssen)
+Ich {{kaufe}} Brot und Milch ; Eu compro pão e leite (kaufen)
+der Rumpf ; fuselagem ; Plural: die Rümpfe
+der Tag ; dia ; Plural: die Tage
+Er {{fährt}} zu schnell auf der Autobahn ; Ele dirige rápido demais na rodovia (fahren)
+die Forschung ; pesquisa ; Plural: die Forschungen
+der Grund ; motivo ; Plural: die Gründe
+die Bahn ; ferrovia, trem ; Plural: die Bahnen
+der Stern ; estrela ; Plural: die Sterne
+der Reisepass ; passaporte ; Plural: -pässe
+Wir {{können}} morgen kommen ; Nós podemos vir amanhã (können)
+die Heizung ; aquecimento ; Plural: die Heizungen
+Wann kommst du {{zurück}} ; Quando você volta (zurückkommen separável)
+der Salat ; salada ; Plural: die Salate
+das Holz ; madeira ; Plural: die Hölzer
+der Bruder ; irmão ; Plural: die Brüder
+Das {{stimmt}} ; Isso está certo (stimmen)
+der Vertrag ; contrato ; Plural: die Verträge
+der Triebwagen ; automotriz ; Plural: die Triebwagen
+die Belastung ; carga, esforço ; Plural: die Belastungen
+der Verbrennungsmotor ; motor a combustão ; Plural: die Verbrennungsmotoren
+der Kolben ; pistão ; Plural: die Kolben
+Ich {{würde}} gern nach Japan reisen ; Eu gostaria de viajar ao Japão (würde + Infinitiv)
+Wir fahren {{in}} die Stadt ; Nós vamos para a cidade (Wohin? + Akkusativ)
+Sie hat eine {{neue}} Wohnung ; Ela tem um apartamento novo (eine + Nominativ/Akk. feminino)
+der Zufall ; acaso ; Plural: die Zufälle
+Ich habe keine {{Ahnung}} ; Eu não faço ideia (keine Ahnung)
+das Ticket ; ticket, bilhete ; Plural: die Tickets
+Ich lerne Deutsch, {{um}} in Berlin zu arbeiten ; Estudo alemão para trabalhar em Berlim (um ... zu)
+Ich lerne Deutsch, {{denn}} ich möchte in Deutschland arbeiten ; Estudo alemão porque quero trabalhar na Alemanha (denn)
+Wir {{waren}} im Urlaub ; Nós estávamos de férias (Präteritum de sein)
+das Experiment ; experimento ; Plural: die Experimente
+Er hat den Zug {{verpasst}} ; Ele perdeu o trem (Perfekt de verpassen)
+die Angst ; medo ; Plural: die Ängste
+Ich möchte Tee {{oder}} Kaffee ; Eu gostaria de chá ou café (oder)
+das Visum ; visto ; Plural: die Visa
+die Wohnung ; apartamento ; Plural: die Wohnungen
+{{Nachdem}} ich gegessen hatte, ging ich spazieren ; Depois de ter comido, fui passear (nachdem)
+der Kofferraum ; porta-malas ; Plural: -räume
+Kannst du {{mich}} abholen ; Você pode me buscar (mich = Akkusativ)
+die Verantwortung ; responsabilidade ; Plural: die Verantwortungen
+Es {{gefällt}} mir hier ; Eu gosto daqui (gefallen)
+die Wasserkraft ; energia hidráulica ; Sem plural
+das Verkehrsschild ; placa de trânsito ; Plural: die Verkehrsschilder
+der Sicherheitsgurt ; cinto de segurança ; Plural: die Sicherheitsgurte
+der Bolzen ; pino ; Plural: die Bolzen
+das Gespräch ; conversa ; Plural: die Gespräche
+Wir wohnen {{bei}} meinen Eltern ; Nós moramos com meus pais (bei + Dativ)
+Ich habe Hunger, {{deshalb}} esse ich etwas ; Eu estou com fome, por isso como algo (deshalb: verbo em 2º lugar)
+Das Buch liegt {{auf}} dem Tisch ; O livro está sobre a mesa (Wo? + Dativ)
+der Vater ; pai ; Plural: die Väter
+die Höhe ; altura ; Plural: die Höhen
+Du {{bist}} mein bester Freund ; Você é meu melhor amigo (sein)
+der Park ; parque ; Plural: die Parks
+der Direktflug ; voo direto ; Plural: -flüge
+der Knochen ; osso ; Plural: die Knochen
+das Triebwerk ; motor de aeronave, turbina ; Plural: die Triebwerke
+die Schwerkraft ; gravidade ; Sem plural
+die Bewerbung ; candidatura ; Plural: die Bewerbungen
+Ich {{stelle}} die Flasche auf den Tisch ; Eu coloco a garrafa em pé na mesa (stellen)
