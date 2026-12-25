@@ -67,3 +67,35 @@ textarea{min-height:90px;resize:vertical}
 .empty{text-align:center;padding:30px 10px}
 .search{margin:6px 0 10px}
 .tag-sig{margin-top:6px;font-size:.85rem}
+
+/* ---- v2: captura rápida, digitar, recuperação, meta mínima ---- */
+.modal{z-index:40}
+#fab{position:fixed;right:18px;bottom:calc(84px + var(--safe-b));width:56px;height:56px;border-radius:50%;border:0;background:var(--accent);color:#08101f;
+  font-size:2rem;line-height:1;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:12;display:none;padding:0}
+#fab:active{transform:scale(.94)}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .25s}
+.btn.big{min-height:58px;font-size:1.1rem}
+.btn:disabled{opacity:.45}
+.goal .bar{height:8px}
+.banner{border-color:#5a4a1f;background:#231f12;line-height:1.45}
+.todo{border-color:#2f4a6b;background:#142030;cursor:pointer}
+.typing{margin-top:18px;width:100%}
+.ti{width:100%;font-size:1.25rem;padding:14px;margin-bottom:8px;text-align:center}
+.keys{display:flex;gap:8px;justify-content:center;margin-top:4px}
+.key{background:var(--panel2);border:1px solid var(--line);border-radius:10px;width:54px;min-height:46px;font-size:1.25rem;color:var(--text)}
+.key:active{background:var(--line)}
+.fb{margin-top:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);width:100%;text-align:left}
+.fb.exact{border-color:var(--good)}.fb.near{border-color:var(--hard)}.fb.wrong{border-color:var(--again)}
+.fb-row{margin-top:8px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:1.15rem;word-break:break-word}
+.tok{color:var(--good)}.tbad{color:var(--again);text-decoration:underline wavy;text-underline-offset:3px}
+.rates button.sug{outline:2px solid var(--text);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:8px 12px;color:var(--text);min-height:40px}
+.chip.on{background:var(--accent);color:#08101f;border-color:transparent}
+.chk{display:flex;gap:8px;align-items:center;margin-top:12px}
+.chk input{width:auto}
+.confetti{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.cf{position:absolute;top:-12px;width:8px;height:14px;border-radius:2px;animation:fall 1.8s ease-in forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg);opacity:.2}}
+@media (prefers-reduced-motion:reduce){.cf{display:none}}
