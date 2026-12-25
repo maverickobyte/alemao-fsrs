@@ -15,7 +15,7 @@ const RECOVERY_N = 15, BACKLOG_AT = 25;
 
 /* ---------- dados ---------- */
 const defaults = () => ({ v: 2, cards: [], logs: [], seeded: false,
-  settings: { retention: 0.9, newPerDay: 10, reviewsPerDay: 200, autoAudio: true, sprint: 10, fuzz: true, typeMode: true, minGoal: 5, theme: 'auto' } });
+  settings: { retention: 0.9, newPerDay: 10, reviewsPerDay: 200, autoAudio: true, sprint: 10, fuzz: true, typeMode: true, minGoal: 5, theme: 'auto', lang: 'en' } });
 function revive(c) { c.fsrs.due = new Date(c.fsrs.due); if (c.fsrs.last_review) c.fsrs.last_review = new Date(c.fsrs.last_review); return c; }
 function load() {
   try {
@@ -35,6 +35,14 @@ let sched;
 function mkSched() { sched = F.fsrs(F.generatorParameters({ request_retention: +db.settings.retention, enable_fuzz: !!db.settings.fuzz })); }
 mkSched();
 function applyTheme() { const t = db.settings.theme || 'auto'; const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches); document.documentElement.dataset.theme = dark ? 'dark' : 'light'; }
+/* traduções: "inglês | português" no mesmo campo; o ajuste escolhe qual mostrar */
+function tl(s) { const p = String(s ?? '').split(' | '); if (p.length < 2) return s ?? ''; const l = db.settings.lang; return l === 'pt' ? p[1] : l === 'both' ? p[0] + ' · ' + p[1] : p[0]; }
+/* nunca mostra a resposta da lacuna dentro da dica */
+function maskLeak(text, answers) {
+  let t = String(text ?? '');
+  try { for (const a of answers) t = t.replace(new RegExp('(?<![\\p{L}])' + a.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}])', 'giu'), '…'); } catch (e) {}
+  return t.replace(/\s*\(\s*[…\s]*\)/g, '').trim();
+}
 const TYPE_LABEL = { noun: 'Substantivo', cloze: 'Lacuna', audio: 'Áudio', basic: 'Carta' };
 const byId = id => db.cards.find(c => c.id === id);
 
@@ -155,19 +163,19 @@ const CLOZE = /\{\{(?:c\d+::)?(.+?)(?:::(.+?))?\}\}/g;
 const clozeAnswers = t => [...t.matchAll(CLOZE)].map(m => m[1]);
 function sideHtml(c, shown) {
   if (c.type === 'noun') {
-    if (!shown) return `<div class="q">${esc(c.tr)}</div><div class="hint">Qual é o artigo e a palavra?</div>`;
+    if (!shown) return `<div class="q">${esc(tl(c.tr))}</div><div class="hint">Qual é o artigo e a palavra?</div>`;
     const ex = c.ex ? `<div class="ex">${esc(c.ex)}</div>` : '';
     const sig = suggestArticle(c.word); const sigTxt = sig ? `<div class="hint">Sinal: -${esc(sig.e)} → ${esc(sig.art)}${sig.art !== c.article ? ' (exceção!)' : ''}</div>` : '';
-    return `<div class="q muted" style="font-size:1.1rem">${esc(c.tr)}</div><div class="a">${artHtml(c.article)} ${esc(c.word)}</div>${sigTxt}${ex}`;
+    return `<div class="q muted" style="font-size:1.1rem">${esc(tl(c.tr))}</div><div class="a">${artHtml(c.article)} ${esc(c.word)}</div>${sigTxt}${ex}`;
   }
   if (c.type === 'cloze') {
     const front = esc(c.text).replace(CLOZE, (m, a, h) => `<span class="cloze">${h ? esc(h) : '…'}</span>`);
     const back = esc(c.text).replace(CLOZE, (m, a) => `<span class="cloze-ans">${a}</span>`);
-    const extra = c.extra ? `<div class="hint">${esc(c.extra)}</div>` : '';
+    const ex0 = c.extra ? (shown ? c.extra : maskLeak(c.extra, clozeAnswers(c.text))) : ''; const extra = ex0 ? `<div class="hint">${esc(tl(ex0))}</div>` : '';
     return `<div class="q">${shown ? back : front}</div>${extra}`;
   }
   if (c.type === 'audio') {
-    return shown ? `<div class="a" style="font-size:1.6rem">${esc(c.text)}</div>${c.tr ? `<div class="hint">${esc(c.tr)}</div>` : ''}`
+    return shown ? `<div class="a" style="font-size:1.6rem">${esc(c.text)}</div>${c.tr ? `<div class="hint">${esc(tl(c.tr))}</div>` : ''}`
       : `<div class="q">Ouça a frase</div><div class="hint">Depois escreva o que ouviu</div>`;
   }
   return `<div class="q">${esc(c.front)}</div>${shown ? `<div class="a" style="font-size:1.5rem;margin-top:6px">${esc(c.back)}</div>` : ''}`;
@@ -298,15 +306,16 @@ function renderStudy() {
       <button class="r3 ${sug === 3 ? 'sug' : ''}" data-r="3">Bom<small>${lab(3)}</small></button><button class="r4" data-r="4">Fácil<small>${lab(4)}</small></button></div>`;
   } else if (typing) bottom = `<div class="row"><button class="btn primary show" id="chk">Verificar</button><button class="btn show" id="giveup" style="flex:.6">Não sei</button></div>`;
   else bottom = `<button class="btn primary show block" id="show">Mostrar resposta</button>`;
+  const sndOff = !S.shown && c.type !== 'audio';
   const audioBtns = c.type === 'audio' && !S.shown ? `<div class="row"><button class="btn" id="play">Ouvir</button><button class="btn" id="slow">Devagar</button></div>` : '';
   app.innerHTML = `<div class="study"><div class="top"><button class="iconbtn" id="x" aria-label="Sair"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
     <div class="bar"><i style="width:${pct}%"></i></div><span class="muted small">${S.i + 1}/${S.total}</span>
-    <button class="iconbtn" id="snd" aria-label="Ouvir"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 8c1.5 1.2 1.5 6.8 0 8M20 5c3 3 3 11 0 14"/></svg></button></div>
+    <button class="iconbtn${sndOff ? ' off' : ''}" id="snd" aria-label="Ouvir"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 8c1.5 1.2 1.5 6.8 0 8M20 5c3 3 3 11 0 14"/></svg></button></div>
     <div class="stage" id="stage"><div class="tk-head"><span>${TYPE_LABEL[c.type]}</span><span>${esc(c.deck)}</span></div>${sideHtml(c, S.shown)}${audioBtns}${typing && !S.shown ? typingHtml(c) : ''}${S.shown ? feedbackHtml(c) : ''}</div>
     ${bottom}
     <div class="row" style="margin-top:8px"><button class="btn small" id="undo" ${undoSnap ? '' : 'disabled'}>Desfazer</button><button class="btn small" id="susp">Suspender</button></div></div>`;
   $('#x').onclick = () => { S = null; render(); };
-  $('#snd').onclick = () => speak(speakText(c) || c.back || c.front);
+  $('#snd').onclick = () => { if (sndOff) return toast('O áudio toca depois de responder'); speak(speakText(c) || c.back || c.front); };
   $('#play')?.addEventListener('click', () => speak(c.text)); $('#slow')?.addEventListener('click', () => speak(c.text, 0.55));
   $('#show')?.addEventListener('click', reveal);
   $('#chk')?.addEventListener('click', () => check(false)); $('#giveup')?.addEventListener('click', () => check(true));
@@ -419,7 +428,7 @@ function renderCards() {
     const when = c.fsrs.state === 0 ? 'nova' : 'em ' + fmtIv(c.fsrs.due.getTime() - Date.now());
     const icon = c.type === 'audio' ? '' : '';
     return `<div class="item" data-id="${c.id}"><div><b>${icon}${c.type === 'noun' ? artHtml(c.article) + ' ' + esc(c.word) : esc(cardLabel(c))}</b>
-      <div class="muted small">${esc(c.tr || c.back || c.extra || '')}</div></div>
+      <div class="muted small">${esc(tl(c.tr || c.back || c.extra || ''))}</div></div>
       <div style="text-align:right"><span class="pill">${esc(c.deck)}</span><div class="muted small">${c.todo ? 'completar' : c.suspended ? 'suspensa' : st + ' · ' + when}</div></div></div>`;
   }).join('');
   app.innerHTML = `<h1>Cartas <small>Karten · ${db.cards.length}</small></h1>
@@ -497,20 +506,25 @@ function bulkSheet() {
   $('#cancel', m).onclick = () => { m.remove(); render(); };
   $('#ok', m).onclick = () => {
     const deck = $('#bd', m).value.trim() || 'Geral'; let n = 0, skipped = 0;
-    const haveNoun = new Set(db.cards.filter(c => c.type === 'noun').map(c => (c.article + ' ' + c.word).toLowerCase()));
-    const haveCloze = new Set(db.cards.filter(c => c.type === 'cloze').map(c => c.text.toLowerCase()));
+    const haveNoun = new Map(db.cards.filter(c => c.type === 'noun').map(c => [(c.article + ' ' + c.word).toLowerCase(), c]));
+    const haveCloze = new Map(db.cards.filter(c => c.type === 'cloze').map(c => [c.text.toLowerCase(), c]));
+    let upd = 0;
     for (const line of $('#bt', m).value.split('\n')) {
       const [a, ...rest] = line.split(/\s*;\s*|\t/); const b = rest.join(' ; '); if (!a.trim()) continue;
       const nm = a.trim().match(/^(der|die|das)\s+(\S.*)$/i);
-      if (a.includes('{{')) { if (haveCloze.has(a.trim().toLowerCase())) { skipped++; continue; } haveCloze.add(a.trim().toLowerCase()); db.cards.push(newCard({ type: 'cloze', text: a.trim(), extra: b, deck })); }
-      else if (nm && b) {
-        const k = (nm[1] + ' ' + nm[2]).toLowerCase(); if (haveNoun.has(k)) { skipped++; continue; } haveNoun.add(k);
-        db.cards.push(newCard({ type: 'noun', article: nm[1].toLowerCase(), word: nm[2], tr: rest[0], ex: rest.slice(1).join(' ; '), deck }));
+      if (a.includes('{{')) {
+        const old = haveCloze.get(a.trim().toLowerCase());
+        if (old) { if (b.includes(' | ') && old.extra !== b) { old.extra = b; upd++; } else skipped++; continue; }
+        const card = newCard({ type: 'cloze', text: a.trim(), extra: b, deck }); haveCloze.set(a.trim().toLowerCase(), card); db.cards.push(card);
+      } else if (nm && b) {
+        const k = (nm[1] + ' ' + nm[2]).toLowerCase(); const old = haveNoun.get(k);
+        if (old) { if (rest[0].includes(' | ') && old.tr !== rest[0]) { old.tr = rest[0]; old.ex = rest.slice(1).join(' ; '); upd++; } else skipped++; continue; }
+        const card = newCard({ type: 'noun', article: nm[1].toLowerCase(), word: nm[2], tr: rest[0], ex: rest.slice(1).join(' ; '), deck }); haveNoun.set(k, card); db.cards.push(card);
       }
       else if (b) db.cards.push(newCard({ type: 'basic', front: a.trim(), back: b, deck }));
       else continue; n++;
     }
-    save(); m.remove(); toast(n + ' cartas adicionadas' + (skipped ? ' · ' + skipped + ' repetidas ignoradas' : '')); localStorage.setItem('lastDeck', deck); render();
+    save(); m.remove(); toast(n + ' cartas adicionadas' + (upd ? ' · ' + upd + ' atualizadas' : '') + (skipped ? ' · ' + skipped + ' repetidas ignoradas' : '')); localStorage.setItem('lastDeck', deck); render();
   };
 }
 
@@ -537,6 +551,7 @@ function renderSettings() {
   const s = db.settings;
   app.innerHTML = `<h1>Ajustes <small>Einstellungen</small></h1>
     <div class="card"><label style="margin-top:0">Tema</label><select id="th"><option value="auto" ${s.theme === 'auto' ? 'selected' : ''}>Automático (segue o iPhone)</option><option value="light" ${s.theme === 'light' ? 'selected' : ''}>Claro (esmalte e papel)</option><option value="dark" ${s.theme === 'dark' ? 'selected' : ''}>Escuro (painel noturno)</option></select>
+      <label>Idioma das traduções</label><select id="lg"><option value="en" ${s.lang === 'en' ? 'selected' : ''}>Inglês</option><option value="pt" ${s.lang === 'pt' ? 'selected' : ''}>Português</option><option value="both" ${s.lang === 'both' ? 'selected' : ''}>Inglês e português</option></select>
       <label>Responder digitando (substantivos, lacunas e áudio)</label><select id="tm"><option value="1" ${s.typeMode ? 'selected' : ''}>Ligado (mais eficaz)</option><option value="0" ${s.typeMode ? '' : 'selected'}>Desligado (virar a carta)</option></select>
       <label>Meta mínima por dia (conta como dia cumprido)</label><input type="number" id="mg" min="1" max="100" value="${s.minGoal}">
       <label>Cartas novas por dia</label><input type="number" id="npd" min="0" max="200" value="${s.newPerDay}">
@@ -555,7 +570,7 @@ function renderSettings() {
   $('#ret').oninput = e => { $('#rv').textContent = Math.round(e.target.value * 100) + '%'; };
   bind('ret', 'retention', Number); bind('npd', 'newPerDay', v => Math.max(0, +v | 0)); bind('rpd', 'reviewsPerDay', v => Math.max(10, +v | 0));
   bind('spr', 'sprint', v => Math.max(3, +v | 0)); bind('aa', 'autoAudio', v => v === '1'); bind('fz', 'fuzz', v => v === '1');
-  bind('tm', 'typeMode', v => v === '1'); $('#th').onchange = e => { s.theme = e.target.value; save(); applyTheme(); }; bind('mg', 'minGoal', v => Math.max(1, +v | 0));
+  bind('tm', 'typeMode', v => v === '1'); $('#th').onchange = e => { s.theme = e.target.value; save(); applyTheme(); }; $('#lg').onchange = e => { s.lang = e.target.value; save(); }; bind('mg', 'minGoal', v => Math.max(1, +v | 0));
   $('#test').onclick = () => speak('Guten Tag! Ich lerne Deutsch.');
   $('#exp').onclick = exportData; $('#imp').onclick = () => $('#file').click();
   $('#file').onchange = e => importData(e.target.files[0]);

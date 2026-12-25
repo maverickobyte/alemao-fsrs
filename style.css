@@ -108,6 +108,7 @@ body.studying #nav{display:none}
 .bar i{display:block;height:100%;transition:width .25s;
   background:linear-gradient(var(--accent),var(--accent)) center/100% 3px no-repeat,repeating-linear-gradient(90deg,var(--accent) 0 3px,transparent 3px 9px)}
 .iconbtn{background:none;border:0;padding:8px;min-width:44px;min-height:44px;color:var(--text);display:flex;align-items:center;justify-content:center}
+.iconbtn.off{opacity:.3}
 .iconbtn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:square}
 
 /* bilhete */
