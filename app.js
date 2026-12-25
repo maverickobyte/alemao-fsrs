@@ -15,7 +15,7 @@ const RECOVERY_N = 15, BACKLOG_AT = 25;
 
 /* ---------- dados ---------- */
 const defaults = () => ({ v: 2, cards: [], logs: [], seeded: false,
-  settings: { retention: 0.9, newPerDay: 10, reviewsPerDay: 200, autoAudio: true, sprint: 10, fuzz: true, typeMode: true, minGoal: 5 } });
+  settings: { retention: 0.9, newPerDay: 10, reviewsPerDay: 200, autoAudio: true, sprint: 10, fuzz: true, typeMode: true, minGoal: 5, theme: 'auto' } });
 function revive(c) { c.fsrs.due = new Date(c.fsrs.due); if (c.fsrs.last_review) c.fsrs.last_review = new Date(c.fsrs.last_review); return c; }
 function load() {
   try {
@@ -29,11 +29,13 @@ let db = load();
 let storageOk = true;
 function save() {
   try { localStorage.setItem(KEY, JSON.stringify(db)); }
-  catch (e) { if (storageOk) { storageOk = false; toast('⚠️ Não consegui salvar. Faça um backup.'); } }
+  catch (e) { if (storageOk) { storageOk = false; toast('Não consegui salvar. Faça um backup.'); } }
 }
 let sched;
 function mkSched() { sched = F.fsrs(F.generatorParameters({ request_retention: +db.settings.retention, enable_fuzz: !!db.settings.fuzz })); }
 mkSched();
+function applyTheme() { const t = db.settings.theme || 'auto'; const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches); document.documentElement.dataset.theme = dark ? 'dark' : 'light'; }
+const TYPE_LABEL = { noun: 'Substantivo', cloze: 'Lacuna', audio: 'Áudio', basic: 'Carta' };
 const byId = id => db.cards.find(c => c.id === id);
 
 function newCard(data) {
@@ -166,7 +168,7 @@ function sideHtml(c, shown) {
   }
   if (c.type === 'audio') {
     return shown ? `<div class="a" style="font-size:1.6rem">${esc(c.text)}</div>${c.tr ? `<div class="hint">${esc(c.tr)}</div>` : ''}`
-      : `<div class="q">🔊</div><div class="hint">Ouça e escreva o que ouviu</div>`;
+      : `<div class="q">Ouça a frase</div><div class="hint">Depois escreva o que ouviu</div>`;
   }
   return `<div class="q">${esc(c.front)}</div>${shown ? `<div class="a" style="font-size:1.5rem;margin-top:6px">${esc(c.back)}</div>` : ''}`;
 }
@@ -179,7 +181,7 @@ function speakText(c) {
 function cardLabel(c) {
   if (c.type === 'noun') return `${c.article || '?'} ${c.word}`;
   if (c.type === 'cloze') return c.text.replace(CLOZE, (m, a) => `[${a}]`);
-  if (c.type === 'audio') return '🔊 ' + c.text;
+  if (c.type === 'audio') return 'Áudio: ' + c.text;
   return c.front;
 }
 
@@ -197,7 +199,7 @@ function render() {
 }
 function fab() {
   let b = $('#fab');
-  if (!b) { b = document.createElement('button'); b.id = 'fab'; b.setAttribute('aria-label', 'Anotar rápido'); b.textContent = '＋'; b.onclick = quickAdd; document.body.appendChild(b); }
+  if (!b) { b = document.createElement('button'); b.id = 'fab'; b.setAttribute('aria-label', 'Anotar rápido'); b.textContent = '+'; b.onclick = quickAdd; document.body.appendChild(b); }
   b.style.display = (!S && (view === 'home' || view === 'cards')) ? 'block' : 'none';
 }
 $('#nav').addEventListener('click', e => { const b = e.target.closest('button'); if (b) go(b.dataset.view); });
@@ -229,24 +231,24 @@ function renderHome() {
   const lastLog = db.logs.length ? db.logs[db.logs.length - 1].d : null;
   const away = lastLog ? Math.round((new Date(today) - new Date(lastLog)) / DAY) : 0;
   const backlog = all.rev.length > BACKLOG_AT;
+  const z = v => v ? '' : ' z';
   const decks = deckNames.map(n => {
     const b = buckets(n); const total = db.cards.filter(c => c.deck === n && !c.todo).length;
-    return `<div class="card deck" data-deck="${esc(n)}"><div><div class="name">${esc(n)}</div><div class="muted small">${total} cartas</div></div>
-      <div class="counts"><span class="c-new">${b.nw.length}</span><span class="c-learn">${b.learn.length}</span><span class="c-due">${b.rev.length}</span></div></div>`;
+    return `<div class="deck" data-deck="${esc(n)}"><div><div class="name">${esc(n)}</div><div class="sub">${total} cartas</div></div><span class="c-new${z(b.nw.length)}">${b.nw.length}</span><span class="c-learn${z(b.learn.length)}">${b.learn.length}</span><span class="c-due${z(b.rev.length)}">${b.rev.length}</span></div>`;
   }).join('');
   const pct = Math.min(100, Math.round(doneToday / goal * 100));
-  const goalTxt = doneToday >= goal ? '✅ Dia cumprido! O resto é bônus.' : `Meta mínima de hoje: ${doneToday}/${goal} cartas`;
-  const mainLabel = dueTotal === 0 ? 'Nada pendente 🎉' : backlog ? `Recuperar (${RECOVERY_N} cartas)` : `▶ Começar (${Math.min(db.settings.sprint, dueTotal)} cartas)`;
-  app.innerHTML = `<h1>Hoje 🇩🇪</h1>
-    <div class="card goal"><div class="row" style="gap:6px"><div class="muted small" style="flex:3">${goalTxt}</div><div class="small" style="flex:1;text-align:right">🔥 ${st.n}${st.freezes ? ' · ❄️' + st.freezes : ''}</div></div>
-      <div class="bar" style="margin-top:8px"><i style="width:${pct}%"></i></div></div>
+  const mainLabel = dueTotal === 0 ? 'Nada pendente' : backlog ? `Recuperar (${RECOVERY_N} cartas)` : `Começar (${Math.min(db.settings.sprint, dueTotal)} cartas)`;
+  app.innerHTML = `<h1>Hoje <small>Heute</small></h1>
+    <div class="card goal"><div class="goal-top"><div class="txt">${doneToday >= goal ? '<span class="stamp">PÜNKTLICH</span> <span class="muted small">Meta cumprida. O resto é bônus.</span>' : `<b>${doneToday}</b> de ${goal} cartas para a meta de hoje`}</div>
+      <div class="serie">Série <span class="flap">${st.n}</span>${st.freezes ? ` <span>pausa ${st.freezes}</span>` : ''}</div></div>
+      <div class="bar"><i style="width:${pct}%"></i></div></div>
     ${backlog ? `<div class="card banner">${away >= 2 ? 'Bem-vindo de volta! ' : ''}Você tem <b>${all.rev.length}</b> revisões acumuladas. Sem pressa: comece pelas <b>${RECOVERY_N} mais urgentes</b>.
       <div class="row" style="margin-top:10px"><button class="btn small" id="spread">Espalhar o resto (7 dias)</button></div></div>` : ''}
     <button class="btn primary block big" id="go-main" ${dueTotal === 0 ? 'disabled' : ''}>${mainLabel}</button>
-    <div class="row" style="margin-top:8px"><button class="btn" id="go-all">Estudar tudo (${dueTotal})</button>${dueTotal === 0 && doneToday < goal ? '<button class="btn" id="go-extra">➕ Estudo extra (5)</button>' : ''}</div>
-    ${todo.length ? `<div class="card todo" id="todo">📝 <b>${todo.length}</b> ${todo.length === 1 ? 'carta' : 'cartas'} para completar <span class="muted small">(toque para abrir)</span></div>` : ''}
-    <h2>Baralhos <span class="small" style="text-transform:none;letter-spacing:0">· <span class="c-new">novas</span> <span class="c-learn">aprendendo</span> <span class="c-due">revisar</span></span></h2>
-    ${decks || `<div class="card empty"><p>Nenhuma carta ainda.</p><button class="btn primary" id="seed">Carregar ${window.SEED.nouns.length + window.SEED.clozes.length + window.SEED.basics.length} cartas iniciais</button></div>`}
+    <div class="row" style="margin-top:8px"><button class="btn" id="go-all">Estudar tudo (${dueTotal})</button>${dueTotal === 0 && doneToday < goal ? '<button class="btn" id="go-extra">Estudo extra (5)</button>' : ''}</div>
+    ${todo.length ? `<div class="card todo" id="todo"><b>${todo.length}</b> ${todo.length === 1 ? 'carta' : 'cartas'} para completar <span class="muted small">(toque para abrir)</span></div>` : ''}
+    <h2>Baralhos <small>Abfahrt</small></h2>
+    ${decks ? `<div class="board"><div class="board-head"><span>Baralho</span><span>Novas</span><span>Apr.</span><span>Rev.</span></div>${decks}</div>` : `<div class="card empty"><p>Nenhuma carta ainda.</p><button class="btn primary" id="seed">Carregar ${window.SEED.nouns.length + window.SEED.clozes.length + window.SEED.basics.length} cartas iniciais</button></div>`}
     ${db.cards.length && !db.seeded ? `<button class="btn block" id="seed" style="margin-top:8px">Adicionar cartas iniciais</button>` : ''}`;
   $('#go-main')?.addEventListener('click', () => startStudy(null, backlog ? 'recovery' : 'sprint'));
   $('#go-all')?.addEventListener('click', () => startStudy(null, 'all'));
@@ -260,13 +262,13 @@ function spreadBacklog() {
   const rev = buckets(null).rev.sort((x, y) => x.fsrs.due - y.fsrs.due).slice(RECOVERY_N);
   if (!rev.length) return;
   if (!confirm(`Adiar ${rev.length} revisões para os próximos 7 dias? O FSRS leva em conta o atraso, então nada se perde.`)) return;
-  rev.forEach(c => { c.fsrs.due = new Date(Date.now() + (1 + Math.random() * 6) * DAY); }); save(); toast('Fila aliviada 👌'); render();
+  rev.forEach(c => { c.fsrs.due = new Date(Date.now() + (1 + Math.random() * 6) * DAY); }); save(); toast('Fila aliviada'); render();
 }
 
 /* ---------- Estudo ---------- */
 function startStudy(deck, mode) {
   const q = buildQueue(deck, mode);
-  if (!q.length) return toast('Nada para estudar agora 🎉');
+  if (!q.length) return toast('Nada para estudar agora');
   S = { q, i: 0, shown: false, result: null, n: 0, again: 0, t0: Date.now(), total: q.length, deck, mode };
   undoSnap = null; render();
 }
@@ -279,7 +281,7 @@ function typingHtml(c) {
 }
 function feedbackHtml(c) {
   const r = S.result; if (!r) return '';
-  const head = { exact: '✅ Certo!', near: '🟡 Quase', wrong: '❌ Ainda não' }[r.g];
+  const head = { exact: 'Certo', near: 'Quase', wrong: 'Ainda não' }[r.g];
   const rows = (r.rows || []).map(x => `<div class="fb-row"><div class="muted small">você escreveu</div><div class="mono">${markTyped(x.typed, x.expected)}</div>${x.typed === x.expected ? '' : `<div class="muted small">esperado</div><div class="mono tok">${esc(x.expected)}</div>`}</div>`).join('');
   return `<div class="fb ${r.g}"><b>${head}</b>${r.msg ? ' · ' + esc(r.msg) : ''}${rows}</div>`;
 }
@@ -296,13 +298,13 @@ function renderStudy() {
       <button class="r3 ${sug === 3 ? 'sug' : ''}" data-r="3">Bom<small>${lab(3)}</small></button><button class="r4" data-r="4">Fácil<small>${lab(4)}</small></button></div>`;
   } else if (typing) bottom = `<div class="row"><button class="btn primary show" id="chk">Verificar</button><button class="btn show" id="giveup" style="flex:.6">Não sei</button></div>`;
   else bottom = `<button class="btn primary show block" id="show">Mostrar resposta</button>`;
-  const audioBtns = c.type === 'audio' && !S.shown ? `<div class="row"><button class="btn" id="play">🔊 Ouvir</button><button class="btn" id="slow">🐢 Devagar</button></div>` : '';
-  app.innerHTML = `<div class="study"><div class="top"><button class="iconbtn" id="x" aria-label="Sair">✕</button>
+  const audioBtns = c.type === 'audio' && !S.shown ? `<div class="row"><button class="btn" id="play">Ouvir</button><button class="btn" id="slow">Devagar</button></div>` : '';
+  app.innerHTML = `<div class="study"><div class="top"><button class="iconbtn" id="x" aria-label="Sair"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
     <div class="bar"><i style="width:${pct}%"></i></div><span class="muted small">${S.i + 1}/${S.total}</span>
-    <button class="iconbtn" id="snd" aria-label="Ouvir">🔊</button></div>
-    <div class="stage" id="stage">${sideHtml(c, S.shown)}${audioBtns}${typing && !S.shown ? typingHtml(c) : ''}${S.shown ? feedbackHtml(c) : ''}</div>
+    <button class="iconbtn" id="snd" aria-label="Ouvir"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 8c1.5 1.2 1.5 6.8 0 8M20 5c3 3 3 11 0 14"/></svg></button></div>
+    <div class="stage" id="stage"><div class="tk-head"><span>${TYPE_LABEL[c.type]}</span><span>${esc(c.deck)}</span></div>${sideHtml(c, S.shown)}${audioBtns}${typing && !S.shown ? typingHtml(c) : ''}${S.shown ? feedbackHtml(c) : ''}</div>
     ${bottom}
-    <div class="row" style="margin-top:8px"><button class="btn small" id="undo" ${undoSnap ? '' : 'disabled'}>↩︎ Desfazer</button><button class="btn small" id="susp">⏸ Suspender</button></div></div>`;
+    <div class="row" style="margin-top:8px"><button class="btn small" id="undo" ${undoSnap ? '' : 'disabled'}>Desfazer</button><button class="btn small" id="susp">Suspender</button></div></div>`;
   $('#x').onclick = () => { S = null; render(); };
   $('#snd').onclick = () => speak(speakText(c) || c.back || c.front);
   $('#play')?.addEventListener('click', () => speak(c.text)); $('#slow')?.addEventListener('click', () => speak(c.text, 0.55));
@@ -347,18 +349,15 @@ function undo() {
   S.n--; if (undoSnap.again) S.again--;
   S.i = undoSnap.i; S.shown = true; S.result = null; undoSnap = null; renderStudy();
 }
-function confetti() {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return '';
-  return Array.from({ length: 28 }, (_, i) => `<i class="cf" style="left:${Math.random() * 100}%;animation-delay:${(Math.random() * .6).toFixed(2)}s;background:hsl(${i * 37 % 360} 80% 60%)"></i>`).join('');
-}
 function renderDone() {
   const mins = Math.max(1, Math.round((Date.now() - S.t0) / 60000));
   const acc = S.n ? Math.round((S.n - S.again) / S.n * 100) : 0;
   const goal = db.settings.minGoal, done = logsOn(dkey(new Date())).length, st = streak();
   const more = buildQueue(null, 'sprint').length;
-  app.innerHTML = `<div class="study"><div class="confetti">${confetti()}</div><div class="stage"><div style="font-size:3rem">🎉</div><div class="q">Sessão concluída!</div>
-    <div class="muted">${S.n} respostas · ${acc}% de acerto · ${mins} min</div>
-    <div>${done >= goal ? '✅ Meta do dia cumprida!' : `Faltam ${goal - done} para a meta de hoje`} · 🔥 ${st.n} dia(s)</div></div>
+  app.innerHTML = `<div class="study"><div class="stage end"><div class="tk-head"><span>Fim da viagem</span><span>${S.n} respostas</span></div>
+    <div class="plate">Endstation<small>Alle aussteigen</small></div>
+    <div class="muted">${S.n} respostas · ${acc}% de acerto · ${mins} min</div><hr class="hr">
+    <div>${done >= goal ? '<span class="stamp">PÜNKTLICH</span> Meta do dia cumprida' : `Faltam ${goal - done} para a meta de hoje`}</div><div class="muted small">Série: ${st.n} dia(s)</div></div>
     ${more ? '<button class="btn primary block" id="more">Mais um sprint</button><div style="height:8px"></div>' : ''}
     <button class="btn block" id="ok">Voltar</button></div>`;
   $('#ok').onclick = () => { S = null; go('home'); };
@@ -372,7 +371,7 @@ document.addEventListener('keydown', e => {
 
 /* ---------- Anotar rápido (botão ＋) ---------- */
 function quickAdd() {
-  const m = sheet(`<h1>Anotar rápido ⚡</h1>
+  const m = sheet(`<h1>Anotar rápido <small>Notiz</small></h1>
     <label>Palavra (com ou sem artigo) ou uma frase</label>
     <input id="qa" placeholder="ex.: Zug, die Reise ou uma frase inteira" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false">
     <div class="tag-sig" id="qprev"></div><div id="chips" class="chips"></div>
@@ -421,10 +420,10 @@ function renderCards() {
     const icon = c.type === 'audio' ? '' : '';
     return `<div class="item" data-id="${c.id}"><div><b>${icon}${c.type === 'noun' ? artHtml(c.article) + ' ' + esc(c.word) : esc(cardLabel(c))}</b>
       <div class="muted small">${esc(c.tr || c.back || c.extra || '')}</div></div>
-      <div style="text-align:right"><span class="pill">${esc(c.deck)}</span><div class="muted small">${c.todo ? '📝 completar' : c.suspended ? '⏸ suspensa' : st + ' · ' + when}</div></div></div>`;
+      <div style="text-align:right"><span class="pill">${esc(c.deck)}</span><div class="muted small">${c.todo ? 'completar' : c.suspended ? 'suspensa' : st + ' · ' + when}</div></div></div>`;
   }).join('');
-  app.innerHTML = `<h1>Cartas <span class="muted small">(${db.cards.length})</span></h1>
-    <div class="row"><button class="btn primary" id="add">＋ Nova carta</button><button class="btn" id="bulk">📋 Em massa</button></div>
+  app.innerHTML = `<h1>Cartas <small>Karten · ${db.cards.length}</small></h1>
+    <div class="row"><button class="btn primary" id="add">Nova carta</button><button class="btn" id="bulk">Em massa</button></div>
     <input class="search" id="q" type="search" placeholder="Buscar…" value="${esc(filter)}" style="margin-top:12px">
     <div class="list">${items || '<p class="muted empty">Nada encontrado.</p>'}</div>`;
   $('#add').onclick = () => editor(null); $('#bulk').onclick = bulkSheet;
@@ -459,7 +458,7 @@ function editor(c) {
     <div id="fields">${fields(cur.type)}</div>
     <label>Baralho</label><input id="f-deck" list="decks" value="${esc(cur.deck)}"><datalist id="decks">${decks.map(d => `<option value="${esc(d)}">`).join('')}</datalist>
     <div class="row" style="margin-top:16px"><button class="btn primary" id="ok">Salvar</button><button class="btn" id="cancel">Cancelar</button></div>
-    ${isNew ? '' : `<div class="row" style="margin-top:10px"><button class="btn" id="susp">${c.suspended ? '▶︎ Reativar' : '⏸ Suspender'}</button><button class="btn danger" id="del">🗑 Apagar</button></div>`}`);
+    ${isNew ? '' : `<div class="row" style="margin-top:10px"><button class="btn" id="susp">${c.suspended ? 'Reativar' : 'Suspender'}</button><button class="btn danger" id="del">Apagar</button></div>`}`);
   const wire = () => {
     const w = $('#f-word', m); if (w) { const upd = () => { const s = suggestArticle(w.value); $('#sig', m).innerHTML = s ? `Sinal: <b>-${esc(s.e)}</b> → <span class="${s.art}">${s.art}</span>${(s.e === 'e' || s.e === 'er') ? ' (tendência, não regra)' : ''}` : ''; }; w.oninput = upd; upd(); }
   };
@@ -526,18 +525,19 @@ function renderStats() {
   const fut = []; for (let i = 0; i < 7; i++) { const a = new Date(); a.setDate(a.getDate() + i); a.setHours(23, 59, 59, 999); const b = new Date(a); b.setDate(b.getDate() - 1);
     fut.push(db.cards.filter(c => !c.suspended && !c.todo && c.fsrs.state !== 0 && (i === 0 ? c.fsrs.due <= a : (c.fsrs.due > b && c.fsrs.due <= a))).length); }
   const fmax = Math.max(1, ...fut); const st = streak();
-  app.innerHTML = `<h1>Estatísticas</h1>
+  app.innerHTML = `<h1>Estatísticas <small>Statistik</small></h1>
     <div class="hero"><div><b>${total}</b><span class="muted small">cartas</span></div><div><b>${ret === null ? '–' : ret + '%'}</b><span class="muted small">retenção 30d</span></div><div><b>${mature}</b><span class="muted small">maduras</span></div></div>
     <h2>Revisões nos últimos 7 dias</h2><div class="card"><div class="chart" style="margin-bottom:22px">${vals.map((v, i) => `<div style="height:${Math.max(4, v / max * 100)}%"><span>${days[i].l}</span></div>`).join('')}</div></div>
     <h2>Previsão para os próximos 7 dias</h2><div class="card"><div class="chart" style="margin-bottom:22px">${fut.map((v, i) => `<div style="height:${Math.max(4, v / fmax * 100)}%;background:var(--good)"><span>${i === 0 ? 'hoje' : '+' + i}</span></div>`).join('')}</div></div>
-    <h2>Estados</h2><div class="card small">Novas: <b>${cnt[0]}</b> · Aprendendo: <b>${cnt[1]}</b> · Revisão: <b>${cnt[2]}</b> · Reaprendendo: <b>${cnt[3]}</b><br>Total de respostas: <b>${db.logs.length}</b> · Sequência: <b>${st.n}</b> dia(s)${st.freezes ? ` (com ${st.freezes} folga${st.freezes > 1 ? 's' : ''} ❄️)` : ''}</div>`;
+    <h2>Estados</h2><div class="card small">Novas: <b>${cnt[0]}</b> · Aprendendo: <b>${cnt[1]}</b> · Revisão: <b>${cnt[2]}</b> · Reaprendendo: <b>${cnt[3]}</b><br>Total de respostas: <b>${db.logs.length}</b> · Sequência: <b>${st.n}</b> dia(s)${st.freezes ? ` (com ${st.freezes} folga${st.freezes > 1 ? 's' : ''})` : ''}</div>`;
 }
 
 /* ---------- Ajustes ---------- */
 function renderSettings() {
   const s = db.settings;
-  app.innerHTML = `<h1>Ajustes</h1>
-    <div class="card"><label style="margin-top:0">Responder digitando (substantivos, lacunas e áudio)</label><select id="tm"><option value="1" ${s.typeMode ? 'selected' : ''}>Ligado (mais eficaz)</option><option value="0" ${s.typeMode ? '' : 'selected'}>Desligado (virar a carta)</option></select>
+  app.innerHTML = `<h1>Ajustes <small>Einstellungen</small></h1>
+    <div class="card"><label style="margin-top:0">Tema</label><select id="th"><option value="auto" ${s.theme === 'auto' ? 'selected' : ''}>Automático (segue o iPhone)</option><option value="light" ${s.theme === 'light' ? 'selected' : ''}>Claro (esmalte e papel)</option><option value="dark" ${s.theme === 'dark' ? 'selected' : ''}>Escuro (painel noturno)</option></select>
+      <label>Responder digitando (substantivos, lacunas e áudio)</label><select id="tm"><option value="1" ${s.typeMode ? 'selected' : ''}>Ligado (mais eficaz)</option><option value="0" ${s.typeMode ? '' : 'selected'}>Desligado (virar a carta)</option></select>
       <label>Meta mínima por dia (conta como dia cumprido)</label><input type="number" id="mg" min="1" max="100" value="${s.minGoal}">
       <label>Cartas novas por dia</label><input type="number" id="npd" min="0" max="200" value="${s.newPerDay}">
       <label>Tamanho do sprint (cartas)</label><input type="number" id="spr" min="3" max="100" value="${s.sprint}">
@@ -547,15 +547,15 @@ function renderSettings() {
       <label>Áudio automático ao mostrar a resposta</label><select id="aa"><option value="1" ${s.autoAudio ? 'selected' : ''}>Ligado</option><option value="0" ${s.autoAudio ? '' : 'selected'}>Desligado</option></select>
       <label>Variação aleatória nos intervalos (fuzz)</label><select id="fz"><option value="1" ${s.fuzz ? 'selected' : ''}>Ligada</option><option value="0" ${s.fuzz ? '' : 'selected'}>Desligada</option></select></div>
     <h2>Backup</h2><div class="card"><p class="muted small" style="margin-top:0">Seus dados ficam só neste aparelho. Exporte de vez em quando e guarde o arquivo no iCloud ou Arquivos.</p>
-      <div class="row"><button class="btn primary" id="exp">⬆︎ Exportar</button><button class="btn" id="imp">⬇︎ Importar</button></div><input type="file" id="file" accept="application/json,.json" hidden></div>
-    <h2>Áudio</h2><div class="card"><button class="btn block" id="test">🔊 Testar voz alemã</button><div class="muted small" id="vinfo" style="margin-top:6px">${deVoice ? 'Voz: ' + esc(deVoice.name) : 'Nenhuma voz alemã encontrada. Instale em Ajustes do iPhone → Acessibilidade → Conteúdo Falado → Vozes.'}</div></div>
+      <div class="row"><button class="btn primary" id="exp">Exportar</button><button class="btn" id="imp">Importar</button></div><input type="file" id="file" accept="application/json,.json" hidden></div>
+    <h2>Áudio</h2><div class="card"><button class="btn block" id="test">Testar voz alemã</button><div class="muted small" id="vinfo" style="margin-top:6px">${deVoice ? 'Voz: ' + esc(deVoice.name) : 'Nenhuma voz alemã encontrada. Instale em Ajustes do iPhone → Acessibilidade → Conteúdo Falado → Vozes.'}</div></div>
     <h2>Perigo</h2><div class="card"><button class="btn danger block" id="reset">Apagar todos os dados</button></div>
     <p class="muted small" style="text-align:center">Algoritmo FSRS via ts-fsrs (MIT)</p>`;
   const bind = (id, key, fn) => $('#' + id).onchange = e => { s[key] = fn(e.target.value); save(); mkSched(); };
   $('#ret').oninput = e => { $('#rv').textContent = Math.round(e.target.value * 100) + '%'; };
   bind('ret', 'retention', Number); bind('npd', 'newPerDay', v => Math.max(0, +v | 0)); bind('rpd', 'reviewsPerDay', v => Math.max(10, +v | 0));
   bind('spr', 'sprint', v => Math.max(3, +v | 0)); bind('aa', 'autoAudio', v => v === '1'); bind('fz', 'fuzz', v => v === '1');
-  bind('tm', 'typeMode', v => v === '1'); bind('mg', 'minGoal', v => Math.max(1, +v | 0));
+  bind('tm', 'typeMode', v => v === '1'); $('#th').onchange = e => { s.theme = e.target.value; save(); applyTheme(); }; bind('mg', 'minGoal', v => Math.max(1, +v | 0));
   $('#test').onclick = () => speak('Guten Tag! Ich lerne Deutsch.');
   $('#exp').onclick = exportData; $('#imp').onclick = () => $('#file').click();
   $('#file').onchange = e => importData(e.target.files[0]);
@@ -579,6 +579,7 @@ async function importData(file) {
 }
 
 /* ---------- início ---------- */
+applyTheme(); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyTheme);
 render();
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => {});
 window.__app = { get db() { return db; }, set db(v) { db = v; }, sched: () => sched, streak, grade, gradeNoun, buckets, buildQueue };

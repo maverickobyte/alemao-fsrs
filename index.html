@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Alemão FSRS</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-<meta name="theme-color" content="#0f1115">
+<meta name="theme-color" content="#0B1B3F">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -12,15 +12,16 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
+<script>try{var s=(JSON.parse(localStorage.getItem('fsrs-de-v1')||'{}').settings)||{};var t=s.theme||'auto';var d=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light'}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div id="app" aria-live="polite"></div>
 <nav id="nav" aria-label="Navegação principal">
-  <button data-view="home"><span>🏠</span>Hoje</button>
-  <button data-view="cards"><span>🗂️</span>Cartas</button>
-  <button data-view="stats"><span>📊</span>Stats</button>
-  <button data-view="settings"><span>⚙️</span>Ajustes</button>
+  <button data-view="home"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 3"/></svg>Hoje</button>
+  <button data-view="cards"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4z"/><path d="M14 7v10" stroke-dasharray="2 2"/></svg>Cartas</button>
+  <button data-view="stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Stats</button>
+  <button data-view="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h10M17 7h4M3 17h4M11 17h10"/><rect x="13" y="4.5" width="4" height="5"/><rect x="7" y="14.5" width="4" height="5"/></svg>Ajustes</button>
 </nav>
 <div id="toast" role="status"></div>
 <script src="vendor/ts-fsrs.umd.js"></script>

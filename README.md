@@ -36,3 +36,7 @@ Depois de mudar arquivos, aumente `VERSION` em `sw.js` (por exemplo `v2`), faça
 - `seed.js`: cartas iniciais (edite à vontade)
 - `sw.js`, `manifest.webmanifest`, `icons/`: instalação e modo offline
 - `vendor/ts-fsrs.umd.js`: algoritmo FSRS (licença em `vendor/ts-fsrs.LICENSE`)
+
+## Visual
+
+Tema "Bahnhof 1985": placas de estação, painel de partidas, bilhete e toques de Videotext, com modo claro, escuro ou automático (Ajustes → Tema). Fontes embutidas para funcionar offline: Barlow e Barlow Condensed (Jeremy Tribby) e VT323 (Peter Hull), ambas SIL Open Font License. Licenças em `fonts/OFL-*.txt`.
