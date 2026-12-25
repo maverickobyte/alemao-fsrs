@@ -133,6 +133,12 @@ body.studying #nav{display:none}
 .r1{background:var(--r1);color:var(--r1t)}.r2{background:var(--r2);color:var(--r2t)}.r3{background:var(--r3);color:var(--r3t)}.r4{background:var(--r4);color:var(--r4t)}
 .rates button.sug{outline:3px solid var(--text);outline-offset:2px}
 
+/* escolher o artigo */
+.artbtns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.artbtn{background:var(--panel);border:3px solid currentColor;border-radius:var(--r);min-height:72px;font:600 2rem/1 var(--display)}
+.artbtn.der{color:var(--der)}.artbtn.die{color:var(--die)}.artbtn.das{color:var(--das)}
+.artbtn:active{background:var(--panel2)}
+
 /* resposta digitada */
 .typing{width:100%;margin-top:6px}
 .ti{width:100%;font:600 1.45rem/1.2 var(--display);padding:12px;margin-bottom:8px;text-align:center}

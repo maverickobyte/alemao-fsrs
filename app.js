@@ -15,7 +15,7 @@ const RECOVERY_N = 15, BACKLOG_AT = 25;
 
 /* ---------- dados ---------- */
 const defaults = () => ({ v: 2, cards: [], logs: [], seeded: false,
-  settings: { retention: 0.9, newPerDay: 10, reviewsPerDay: 200, autoAudio: true, sprint: 10, fuzz: true, typeMode: true, minGoal: 5, theme: 'auto', lang: 'en' } });
+  settings: { retention: 0.9, newPerDay: 10, reviewsPerDay: 200, autoAudio: true, sprint: 10, fuzz: true, typeMode: true, minGoal: 5, theme: 'auto', lang: 'en', nounMode: 'auto' } });
 function revive(c) { c.fsrs.due = new Date(c.fsrs.due); if (c.fsrs.last_review) c.fsrs.last_review = new Date(c.fsrs.last_review); return c; }
 function load() {
   try {
@@ -163,7 +163,7 @@ const CLOZE = /\{\{(?:c\d+::)?(.+?)(?:::(.+?))?\}\}/g;
 const clozeAnswers = t => [...t.matchAll(CLOZE)].map(m => m[1]);
 function sideHtml(c, shown) {
   if (c.type === 'noun') {
-    if (!shown) return `<div class="q">${esc(tl(c.tr))}</div><div class="hint">Qual é o artigo e a palavra?</div>`;
+    if (!shown) return nounChoose(c) ? `<div class="a">${esc(c.word)}</div><div class="hint">${esc(tl(c.tr))}</div><div class="hint">Qual é o artigo?</div>` : `<div class="q">${esc(tl(c.tr))}</div><div class="hint">Qual é o artigo e a palavra?</div>`;
     const ex = c.ex ? `<div class="ex">${esc(c.ex)}</div>` : '';
     const sig = suggestArticle(c.word); const sigTxt = sig ? `<div class="hint">Sinal: -${esc(sig.e)} → ${esc(sig.art)}${sig.art !== c.article ? ' (exceção!)' : ''}</div>` : '';
     return `<div class="q muted" style="font-size:1.1rem">${esc(tl(c.tr))}</div><div class="a">${artHtml(c.article)} ${esc(c.word)}</div>${sigTxt}${ex}`;
@@ -280,7 +280,13 @@ function startStudy(deck, mode) {
   S = { q, i: 0, shown: false, result: null, n: 0, again: 0, t0: Date.now(), total: q.length, deck, mode };
   undoSnap = null; render();
 }
-const needsTyping = c => db.settings.typeMode && (c.type === 'noun' || c.type === 'cloze' || c.type === 'audio');
+/* substantivo: palavras novas = ver a palavra alemã e escolher o artigo; quando já está firme, produzir (traduzir → alemão) */
+function nounChoose(c) {
+  if (c.type !== 'noun' || !c.article) return false;
+  const m = db.settings.nounMode || 'auto'; if (m === 'choose') return true; if (m === 'type') return false;
+  return !(c.fsrs.state === 2 && c.fsrs.stability >= 10);
+}
+const needsTyping = c => db.settings.typeMode && !nounChoose(c) && (c.type === 'noun' || c.type === 'cloze' || c.type === 'audio');
 function typingHtml(c) {
   const n = c.type === 'cloze' ? clozeAnswers(c.text).length : 1;
   const ph = c.type === 'noun' ? 'ex.: der Zug' : c.type === 'audio' ? 'o que você ouviu…' : 'lacuna';
@@ -304,9 +310,10 @@ function renderStudy() {
     const lab = k => fmtIv(r[k].card.due.getTime() - now);
     bottom = `<div class="rates"><button class="r1 ${sug === 1 ? 'sug' : ''}" data-r="1">Errei<small>${lab(1)}</small></button><button class="r2 ${sug === 2 ? 'sug' : ''}" data-r="2">Difícil<small>${lab(2)}</small></button>
       <button class="r3 ${sug === 3 ? 'sug' : ''}" data-r="3">Bom<small>${lab(3)}</small></button><button class="r4" data-r="4">Fácil<small>${lab(4)}</small></button></div>`;
-  } else if (typing) bottom = `<div class="row"><button class="btn primary show" id="chk">Verificar</button><button class="btn show" id="giveup" style="flex:.6">Não sei</button></div>`;
+  } else if (nounChoose(c)) bottom = `<div class="artbtns"><button class="artbtn der" data-a="der">der</button><button class="artbtn die" data-a="die">die</button><button class="artbtn das" data-a="das">das</button></div>`;
+  else if (typing) bottom = `<div class="row"><button class="btn primary show" id="chk">Verificar</button><button class="btn show" id="giveup" style="flex:.6">Não sei</button></div>`;
   else bottom = `<button class="btn primary show block" id="show">Mostrar resposta</button>`;
-  const sndOff = !S.shown && c.type !== 'audio';
+  const sndOff = !S.shown && c.type !== 'audio' && !nounChoose(c);
   const audioBtns = c.type === 'audio' && !S.shown ? `<div class="row"><button class="btn" id="play">Ouvir</button><button class="btn" id="slow">Devagar</button></div>` : '';
   app.innerHTML = `<div class="study"><div class="top"><button class="iconbtn" id="x" aria-label="Sair"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
     <div class="bar"><i style="width:${pct}%"></i></div><span class="muted small">${S.i + 1}/${S.total}</span>
@@ -315,9 +322,10 @@ function renderStudy() {
     ${bottom}
     <div class="row" style="margin-top:8px"><button class="btn small" id="undo" ${undoSnap ? '' : 'disabled'}>Desfazer</button><button class="btn small" id="susp">Suspender</button></div></div>`;
   $('#x').onclick = () => { S = null; render(); };
-  $('#snd').onclick = () => { if (sndOff) return toast('O áudio toca depois de responder'); speak(speakText(c) || c.back || c.front); };
+  $('#snd').onclick = () => { if (sndOff) return toast('O áudio toca depois de responder'); if (!S.shown && nounChoose(c)) return speak(c.word); speak(speakText(c) || c.back || c.front); };
   $('#play')?.addEventListener('click', () => speak(c.text)); $('#slow')?.addEventListener('click', () => speak(c.text, 0.55));
   $('#show')?.addEventListener('click', reveal);
+  $$('.artbtn').forEach(b => b.addEventListener('click', () => chooseArt(b.dataset.a)));
   $('#chk')?.addEventListener('click', () => check(false)); $('#giveup')?.addEventListener('click', () => check(true));
   $$('.ti').forEach(inp => inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); check(false); } }));
   let last = $('#ti0'); $$('.ti').forEach(i => i.addEventListener('focus', () => { last = i; }));
@@ -341,6 +349,11 @@ function check(giveUp) {
   else { g = grade(typed[0], c.text, true); rows = [{ typed: typed[0], expected: c.text }]; if (g === 'near') msg = 'Confira maiúscula e tremas'; }
   S.result = { g, msg, rows }; S.shown = true; renderStudy();
   if (db.settings.autoAudio && c.type !== 'audio') speak(speakText(c));
+}
+function chooseArt(a) {
+  const c = byId(S.q[S.i]); const ok = a === c.article;
+  S.result = { g: ok ? 'exact' : 'wrong', msg: ok ? '' : `Era “${c.article}”, você escolheu “${a}”`, rows: [] }; S.shown = true; renderStudy();
+  if (db.settings.autoAudio) speak(speakText(c));
 }
 function rate(r) {
   const c = byId(S.q[S.i]); const now = new Date();
@@ -374,7 +387,7 @@ function renderDone() {
 }
 document.addEventListener('keydown', e => {
   if (!S || S.i >= S.q.length || /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
-  if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (S.shown) rate(S.result ? { exact: 3, near: 2, wrong: 1 }[S.result.g] : 3); else if (needsTyping(byId(S.q[S.i]))) check(false); else reveal(); }
+  if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (S.shown) rate(S.result ? { exact: 3, near: 2, wrong: 1 }[S.result.g] : 3); else if (needsTyping(byId(S.q[S.i]))) check(false); else if (nounChoose(byId(S.q[S.i]))) { /* escolha o artigo */ } else reveal(); }
   else if (S.shown && '1234'.includes(e.key)) rate(+e.key);
 });
 
@@ -552,6 +565,7 @@ function renderSettings() {
   app.innerHTML = `<h1>Ajustes <small>Einstellungen</small></h1>
     <div class="card"><label style="margin-top:0">Tema</label><select id="th"><option value="auto" ${s.theme === 'auto' ? 'selected' : ''}>Automático (segue o iPhone)</option><option value="light" ${s.theme === 'light' ? 'selected' : ''}>Claro (esmalte e papel)</option><option value="dark" ${s.theme === 'dark' ? 'selected' : ''}>Escuro (painel noturno)</option></select>
       <label>Idioma das traduções</label><select id="lg"><option value="en" ${s.lang === 'en' ? 'selected' : ''}>Inglês</option><option value="pt" ${s.lang === 'pt' ? 'selected' : ''}>Português</option><option value="both" ${s.lang === 'both' ? 'selected' : ''}>Inglês e português</option></select>
+      <label>Substantivos</label><select id="nm"><option value="auto" ${s.nounMode === 'auto' ? 'selected' : ''}>Automático: palavras novas pedem só o artigo</option><option value="choose" ${s.nounMode === 'choose' ? 'selected' : ''}>Sempre escolher o artigo</option><option value="type" ${s.nounMode === 'type' ? 'selected' : ''}>Sempre digitar a palavra</option></select>
       <label>Responder digitando (substantivos, lacunas e áudio)</label><select id="tm"><option value="1" ${s.typeMode ? 'selected' : ''}>Ligado (mais eficaz)</option><option value="0" ${s.typeMode ? '' : 'selected'}>Desligado (virar a carta)</option></select>
       <label>Meta mínima por dia (conta como dia cumprido)</label><input type="number" id="mg" min="1" max="100" value="${s.minGoal}">
       <label>Cartas novas por dia</label><input type="number" id="npd" min="0" max="200" value="${s.newPerDay}">
@@ -570,7 +584,7 @@ function renderSettings() {
   $('#ret').oninput = e => { $('#rv').textContent = Math.round(e.target.value * 100) + '%'; };
   bind('ret', 'retention', Number); bind('npd', 'newPerDay', v => Math.max(0, +v | 0)); bind('rpd', 'reviewsPerDay', v => Math.max(10, +v | 0));
   bind('spr', 'sprint', v => Math.max(3, +v | 0)); bind('aa', 'autoAudio', v => v === '1'); bind('fz', 'fuzz', v => v === '1');
-  bind('tm', 'typeMode', v => v === '1'); $('#th').onchange = e => { s.theme = e.target.value; save(); applyTheme(); }; $('#lg').onchange = e => { s.lang = e.target.value; save(); }; bind('mg', 'minGoal', v => Math.max(1, +v | 0));
+  bind('tm', 'typeMode', v => v === '1'); $('#th').onchange = e => { s.theme = e.target.value; save(); applyTheme(); }; $('#lg').onchange = e => { s.lang = e.target.value; save(); }; $('#nm').onchange = e => { s.nounMode = e.target.value; save(); }; bind('mg', 'minGoal', v => Math.max(1, +v | 0));
   $('#test').onclick = () => speak('Guten Tag! Ich lerne Deutsch.');
   $('#exp').onclick = exportData; $('#imp').onclick = () => $('#file').click();
   $('#file').onchange = e => importData(e.target.files[0]);
